@@ -1,0 +1,30 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Inicio de Sesión y Recuperación - PayFácil — Initial Screen
+2. Registro de Comercio y Cuenta - PayFácil
+3. Emisión de Comprobantes - PayFácil
+4. Cobro Presencial NFC - PayFácil
+5. Validación KYC y Cuenta - PayFácil
+
+### Navigation Flow
+- Validación KYC y Cuenta - PayFácil:
+  - Element (xpath: `//a[@data-path='cobro-nfc-inmediato']`) → Cobro Presencial NFC - PayFácil (push transition)
+  - Element (xpath: `//header//button[contains(., 'Cerrar Sesión')]`) → Inicio de Sesión y Recuperación - PayFácil (push_back transition)
+- Inicio de Sesión y Recuperación - PayFácil:
+  - Element (xpath: `//form[@id='form-login']//button[@type='submit']`) → Cobro Presencial NFC - PayFácil (push transition)
+  - Element (xpath: `//a[contains(text(), 'Regístrate gratis aquí')]`) → Registro de Comercio y Cuenta - PayFácil (push transition)
+- Registro de Comercio y Cuenta - PayFácil:
+  - Element (xpath: `//button[@id='submitBtn']`) → Validación KYC y Cuenta - PayFácil (push transition)
+  - Element (xpath: `//a[@data-path='login']`) → Inicio de Sesión y Recuperación - PayFácil (push_back transition)
+- Cobro Presencial NFC - PayFácil:
+  - Element (xpath: `//a[@data-path='historial-&-comprobantes']`) → Emisión de Comprobantes - PayFácil (none transition)
+  - Element (xpath: `//button[@id='btn-emit-receipt']`) → Emisión de Comprobantes - PayFácil (push transition)
+  - Element (xpath: `//div[@id='user-dropdown-menu']//a[contains(., 'Cerrar Sesión')]`) → Inicio de Sesión y Recuperación - PayFácil (push_back transition)
+- Emisión de Comprobantes - PayFácil:
+  - Element (xpath: `//a[@data-path='cobro-nfc-inmediato']`) → Cobro Presencial NFC - PayFácil (none transition)
+  - Element (xpath: `//span[contains(text(), 'Cerrar Sesión')]/ancestor::a[1]`) → Inicio de Sesión y Recuperación - PayFácil (push_back transition)
+
+Make sure the screen are connected as defined in the navigation flow.

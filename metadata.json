@@ -1,0 +1,6 @@
+{
+  "name": "PayFácil SoftPOS",
+  "description": "Plataforma chilena de cobro presencial NFC SoftPOS, validación KYC de comercios y emisión de comprobantes digitales DTE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

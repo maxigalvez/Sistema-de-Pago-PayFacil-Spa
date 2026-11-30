@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'on-error': '#ffffff', 'on-secondary-fixed': '#002113', 'primary': '#006948', 'tertiary': '#286652', 'primary-fixed': '#85f8c4', 'surface-container-low': '#f2f3ff', 'surface-dim': '#d2d9f4', 'surface-container': '#eaedff', 'on-primary': '#ffffff', 'surface-tint': '#006c4a', 'surface-container-highest': '#dae2fd', 'on-tertiary-fixed-variant': '#0b513d', 'on-secondary-container': '#00714d', 'on-background': '#131b2e', 'tertiary-container': '#43806a', 'outline': '#6d7a72', 'surface-bright': '#faf8ff', 'surface-variant': '#dae2fd', 'primary-fixed-dim': '#68dba9', 'inverse-surface': '#283044', 'error': '#ba1a1a', 'error-container': '#ffdad6', 'inverse-primary': '#68dba9', 'primary-container': '#00855d', 'outline-variant': '#bccac0', 'secondary-fixed': '#6ffbbe', 'surface-container-lowest': '#ffffff', 'on-secondary-fixed-variant': '#005236', 'on-tertiary-container': '#f5fff8', 'secondary-container': '#6cf8bb', 'on-surface': '#131b2e', 'secondary-fixed-dim': '#4edea3', 'surface': '#faf8ff', 'background': '#faf8ff', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'surface-container-high': '#e2e7ff', 'on-error-container': '#93000a', 'tertiary-fixed': '#b0f0d6', 'on-primary-container': '#f5fff7', 'on-tertiary-fixed': '#002117', 'on-surface-variant': '#3d4a42', 'on-primary-fixed': '#002114', 'inverse-on-surface': '#eef0ff', 'on-primary-fixed-variant': '#005137', 'secondary': '#006c49', 'tertiary-fixed-dim': '#95d3ba' }, 'borderRadius': { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, 'spacing': { 'space-sm': '0.5rem', 'margin': '1rem', 'gutter-desktop': '1.5rem', 'space-xl': '2.5rem', 'space-xs': '0.25rem', 'margin-tablet': '1.5rem', 'space-lg': '1.5rem', 'space-md': '1rem', 'margin-desktop': '2rem', 'gutter': '1rem' }, 'fontFamily': { 'headline-lg': ['Plus Jakarta Sans'], 'body-lg': ['Inter'], 'label-lg': ['Inter'], 'headline-md': ['Plus Jakarta Sans'], 'body-sm': ['Inter'], 'display-currency': ['Plus Jakarta Sans'], 'label-sm': ['Inter'], 'body-md': ['Inter'], 'label-md': ['Inter'], 'display-currency-mobile': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-xl-mobile': ['Plus Jakarta Sans'], 'keypad-num': ['Plus Jakarta Sans'] }, 'fontSize': { 'headline-lg': ['24px', { 'lineHeight': '32px', 'letterSpacing': '-0.01em', 'fontWeight': '600' }], 'body-lg': ['16px', { 'lineHeight': '24px', 'fontWeight': '400' }], 'label-lg': ['14px', { 'lineHeight': '20px', 'letterSpacing': '0.01em', 'fontWeight': '600' }], 'headline-md': ['20px', { 'lineHeight': '28px', 'fontWeight': '600' }], 'body-sm': ['12px', { 'lineHeight': '16px', 'fontWeight': '400' }], 'display-currency': ['56px', { 'lineHeight': '64px', 'letterSpacing': '-0.03em', 'fontWeight': '700' }], 'label-sm': ['11px', { 'lineHeight': '14px', 'letterSpacing': '0.04em', 'fontWeight': '600' }], 'body-md': ['14px', { 'lineHeight': '20px', 'fontWeight': '400' }], 'label-md': ['12px', { 'lineHeight': '16px', 'letterSpacing': '0.02em', 'fontWeight': '600' }], 'display-currency-mobile': ['40px', { 'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700' }], 'headline-xl': ['32px', { 'lineHeight': '40px', 'letterSpacing': '-0.02em', 'fontWeight': '700' }], 'headline-xl-mobile': ['26px', { 'lineHeight': '34px', 'letterSpacing': '-0.01em', 'fontWeight': '700' }], 'keypad-num': ['28px', { 'lineHeight': '32px', 'fontWeight': '500' }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop max-w-[1200px] mx-auto flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="PayFácil Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtWiMCoGVK8wM4kBqHNSEx7_HiLFb7d_rwTJAK-_U93UED1PcRimQXIp8dfSfegC7tsp_bT9mJzoNLVsmOLoGEfEnZOUYl__99NXZ2caFZymYftisjx5vrD2wOOuQy7Y8b3NWo_rD1g49jcjgEnWY8dhl5PGJaEaMLZ_4KlWsHbueHZUZJkIyFh4RVAUabA-MbhFr5YrIKlRgEEX2qLBVa1A6Q7eftBun_yLegnUC_"><span class="font-headline-md text-headline-md tracking-tight text-primary">PayFácil</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-1 bg-secondary-container/40 rounded-full"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-secondary-fixed-variant">Terminal Activo (NFC Listo)</span></div></div><div class="flex items-center gap-space-md"><button type="button" class="flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-sm text-label-sm transition-colors"><span class="material-symbols-outlined text-[18px]">logout</span><span class="hidden sm:inline">Cerrar Sesión</span></button></div></div></header><main class="w-full flex-1 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop mt-20"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Banner / Operational Security Context -->
+<div class="w-full flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-lg bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Validación de Identidad Obligatoria (KYC)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conforme a la normativa bancaria CMF y estándares PCI-DSS para liquidación en 24h.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs self-start md:self-auto px-space-sm py-1 bg-surface-container-highest/60 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Cifrado Bancario 256-bit</span>
+</div>
+</div>
+<!-- Stepper Flow Navigation -->
+<div class="w-full mb-space-xl px-space-xs">
+<div class="grid grid-cols-4 relative items-center gap-space-xs md:gap-space-md">
+<!-- Step 1 (Completed) -->
+<button class="group flex flex-col items-center text-center cursor-pointer focus:outline-none" onclick="goToStep(1)" type="button">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center ring-4 ring-primary/20 shadow-sm transition-all duration-300" id="step-node-1"><span class="material-symbols-outlined text-[18px]">check</span></div>
+<span class="font-label-sm text-label-sm text-primary font-bold mt-2">1. Titular</span>
+<span class="hidden sm:inline font-body-sm text-body-sm text-on-surface-variant">Completado</span>
+</button>
+<!-- Step 2 (Active/Accessible) -->
+<button class="group flex flex-col items-center text-center cursor-pointer focus:outline-none" onclick="goToStep(2)" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center transition-all duration-300" id="step-node-2"><span class="material-symbols-outlined text-[18px]">check</span></div>
+<span class="font-label-sm text-label-sm text-primary font-bold mt-2">2. OTP Seguro</span>
+<span class="hidden sm:inline font-body-sm text-body-sm text-primary font-medium">Verificación</span>
+</button>
+<!-- Step 3 (Identity OCR & Biometrics) -->
+<button class="group flex flex-col items-center text-center cursor-pointer focus:outline-none" onclick="goToStep(3)" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center transition-all duration-300" id="step-node-3"><span class="material-symbols-outlined text-[18px]">check</span></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-2">3. Cédula &amp; Facial</span>
+<span class="hidden sm:inline font-body-sm text-body-sm text-on-surface-variant">Biometría</span>
+</button>
+<!-- Step 4 (Bank Account Matching) -->
+<button class="group flex flex-col items-center text-center cursor-pointer focus:outline-none" onclick="goToStep(4)" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center transition-all duration-300" id="step-node-4"><span class="material-symbols-outlined text-[18px]">check</span></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-2">4. Cuenta Bancaria</span>
+<span class="hidden sm:inline font-body-sm text-body-sm text-on-surface-variant">RE-05 Match</span>
+</button>
+</div>
+</div>
+<!-- Main Multi-Step Interactive Card -->
+<div class="w-full max-w-[820px] mx-auto bg-surface-container-lowest rounded-xl shadow-sm p-space-md sm:p-space-lg md:p-space-xl">
+<!-- STEP 1: Datos Personales (Already filled/preview) -->
+<section class="flex-col gap-space-lg flex" id="step-view-1">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Paso 1 de 4</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Datos Personales y de Negocio</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Información base registrada para la emisión del SoftPOS.</p>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-container/40 text-on-secondary-fixed-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span> Validado
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md bg-surface-container-low p-space-md rounded-lg">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nombre y Apellido</span>
+<p class="font-label-lg text-label-lg text-on-surface">Matías Ignacio Silva Valdés</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">RUT / Cédula</span>
+<p class="font-label-lg text-label-lg text-on-surface">16.482.910-K</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Teléfono Móvil</span>
+<p class="font-label-lg text-label-lg text-on-surface">+56 9 8452 1190</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Correo Electrónico</span>
+<p class="font-label-lg text-label-lg text-on-surface">matias.silva@cafesantiago.cl</p>
+</div>
+</div>
+<div class="flex justify-end pt-space-sm">
+<button class="px-space-lg py-3 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-transform active:scale-[0.98] flex items-center gap-space-xs" onclick="goToStep(2)" type="button">
+<span>Continuar a Validación OTP</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- STEP 2: Verificación OTP (CRITERIO 1) -->
+<section class="flex-col gap-space-lg hidden" id="step-view-2">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Paso 2 de 4</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Verificación por Código de Seguridad OTP</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Hemos enviado un código dinámico de 6 dígitos para validar tu identidad celular y correo.</p>
+</div>
+<!-- Channel Switcher -->
+<div class="flex items-center gap-space-sm bg-surface-container-low p-space-xs rounded-lg max-w-sm">
+<button class="flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-xs transition-colors flex items-center justify-center gap-1" id="tab-sms" onclick="switchOtpChannel('sms')" type="button">
+<span class="material-symbols-outlined text-[16px]">sms</span> SMS (+56 9 8452 1190)
+        </button>
+<button class="flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center gap-1" id="tab-email" onclick="switchOtpChannel('email')" type="button">
+<span class="material-symbols-outlined text-[16px]">mail</span> Correo Electrónico
+        </button>
+</div>
+<!-- 6-Digit Interactive Input Group -->
+<div class="flex flex-col items-center gap-space-md py-space-sm">
+<div class="flex items-center gap-2 sm:gap-space-sm justify-center w-full">
+<input autofocus="" class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="7">
+<input class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="2">
+<input class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="9">
+<span class="text-on-surface-variant font-bold text-headline-md">-</span>
+<input class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="4">
+<input class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="1">
+<input class="otp-input w-12 h-14 sm:w-14 sm:h-16 text-center text-headline-lg font-headline-lg bg-surface-container-low text-on-surface rounded-lg focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+</div>
+<div class="flex items-center gap-space-xs text-primary font-label-sm text-label-sm" id="otp-status-feedback">
+<span class="material-symbols-outlined text-[16px]">lock_clock</span>
+<span>Código válido durante los próximos minutos</span>
+</div>
+<!-- Timer / Resend CTA -->
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span>¿No recibiste el mensaje?</span>
+<span class="text-on-surface font-semibold hidden" id="otp-timer-box">Reenviar en <span class="text-primary font-bold" id="otp-countdown">00:00</span>s</span>
+<button class="text-primary font-semibold hover:underline" id="btn-resend-otp" onclick="resendOtp()" type="button">Reenviar código ahora</button>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-sm">
+<button class="w-full sm:w-auto px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors" onclick="goToStep(1)" type="button">
+          Modificar teléfono o correo
+        </button>
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-transform active:scale-[0.98] flex items-center justify-center gap-space-xs" onclick="completeOtpStep()" type="button">
+<span>Validar Código OTP</span>
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</button>
+</div>
+</section>
+<!-- STEP 3: Cédula de Identidad & Biometría Facial (CRITERIO 2) -->
+<section class="flex-col gap-space-lg hidden" id="step-view-3">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Paso 3 de 4</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Cédula de Identidad y Biometría Facial</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Digitalización de documento oficial (ambos lados) y comprobación de vida con cámara frontal.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Front ID Drop Area -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">1. Frente de Cédula / DNI</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> Escaneado OK</span>
+</div>
+<div class="relative group h-44 rounded-xl bg-surface-container-low overflow-hidden flex flex-col items-center justify-center p-space-sm cursor-pointer hover:bg-surface-container transition-colors">
+<div class="w-full h-full rounded-lg bg-cover bg-center relative flex items-end p-space-sm" data-alt="Close up view of the front side of a Chilean national identity card with clear legal credentials, embedded microchip, clean lighting, held in an inspection scanner frame." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfdrpRv4WYhae-jFKkpMWU9L9u54S9j-g6Y2BOHCPMzqBCu9XR9QcY7vrN09YwbtrkXOlJt5NYGcOlQInQvXIPbuCP-fcDVrMw-Xq9M9X7t9bb8SR7OFSFf9Mr3W9qXj_th0_1umdi1tcSGpPWrNjuNY89E26ir6BlMAO7Of5ODr4piibIZqBVZZm1CnmIIytkPnQGCwm9Wi466yadXNv1LH4kB1605t502SNloHtL')">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[1px] flex items-center justify-center">
+<div class="bg-surface-container-lowest/90 px-space-md py-1.5 rounded-full flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">document_scanner</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">RUT: 16.482.910-K Detectado</span>
+</div>
+</div>
+<div class="relative z-10 w-full flex justify-between items-center text-on-primary">
+<span class="font-label-sm text-label-sm bg-inverse-surface/80 px-2 py-0.5 rounded">Frente Cédula</span>
+<span class="material-symbols-outlined text-[18px]">sync</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Back ID Drop Area -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">2. Reverso con Código OCR</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> MRZ Leído</span>
+</div>
+<div class="relative group h-44 rounded-xl bg-surface-container-low overflow-hidden flex flex-col items-center justify-center p-space-sm cursor-pointer hover:bg-surface-container transition-colors">
+<div class="w-full h-full rounded-lg bg-cover bg-center relative flex items-end p-space-sm" data-alt="Detailed photograph of the back of a national identity card showing security holograms, signature line, and bottom machine readable MRZ barcode strip on a clean merchant table." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCIp4E-oQeUYAEUVumPhNgm8IkFdInV65TDhAWxtQYVANowCwaT4-iSgDymUqQDhuS_qBSYxOQ6oiRvEWpPZlb12lsu2GNy_QaDlrVmVxadh5aUaLNw8jQI2AOZ2nTaP9sZwmlpXs8z-gFykEF7k0WX8ls3ngdbfLhE9CE2mZKLrZ6Y_Z_Obv-Prjb802BQkwZb1mv-C1M-scUYRxD5-pV7srz_5mjjMLCyvxkGawp1')">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[1px] flex items-center justify-center">
+<div class="bg-surface-container-lowest/90 px-space-md py-1.5 rounded-full flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Código de Serie Verificado</span>
+</div>
+</div>
+<div class="relative z-10 w-full flex justify-between items-center text-on-primary">
+<span class="font-label-sm text-label-sm bg-inverse-surface/80 px-2 py-0.5 rounded">Reverso Cédula</span>
+<span class="material-symbols-outlined text-[18px]">sync</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Biometric Facial Verification Box -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col md:flex-row items-center gap-space-lg">
+<div class="relative w-36 h-36 rounded-full overflow-hidden shrink-0 shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="A smiling Hispanic professional male merchant looking directly forward into a digital facial recognition camera reticle with soft emerald guidance markers in high-definition studio light." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsM8MrHBktHGU2JDAFdCjMXvHhtljKJQ0NEy3xAH-W6drS5cvqrW_guk1fdeTtTWEZrJVqQUe0VToWloNyaFZIHYGTLk9XrNWj1jgwDowDhnQJypbArdYJtQ_j0pg91o3hCh-RHtwuNQMtNDiD8tbGyKnr5uhDWHOsDq5lNzPeRVENZgysVCOcq07-FbVBtf6VRLf4rTyHTm_RBmBz8bxiJCguj85rIhmtMIgODS_k')"></div>
+<div class="absolute inset-0 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[36px] text-primary">face_retouching_natural</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-space-xs text-center md:text-left">
+<div class="flex flex-wrap items-center justify-center md:justify-start gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface">Validación Biométrica Facial</span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">99.8% Coincidencia</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prueba de vida completada exitosamente. Se corroboró la correlación entre la selfie biométrica y la fotografía oficial del documento de identidad.</p>
+<div class="flex items-center justify-center md:justify-start gap-space-sm mt-1">
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified_user</span> Sin indicios de manipulación
+            </span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-sm">
+<button class="w-full sm:w-auto px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors" onclick="goToStep(2)" type="button">
+          Volver a OTP
+        </button>
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-transform active:scale-[0.98] flex items-center justify-center gap-space-xs" onclick="goToStep(4)" type="button">
+<span>Confirmar Identidad y Vincular Cuenta</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- STEP 4: Verificación Cuenta Bancaria RE-05 (CRITERIO 3) -->
+<section class="flex-col gap-space-lg hidden" id="step-view-4">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Paso 4 de 4</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Verificación de Cuenta Bancaria de Destino</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Para habilitar transferencias automáticas en &lt;24 horas, la cuenta debe coincidir 100% con la identidad validada (Requerimiento RE-05).</p>
+</div>
+<!-- Live Match Visual Card -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">fact_check</span>
+            Cruce de Identidad en Tiempo Real
+          </span>
+<span class="px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm text-label-sm font-bold flex items-center gap-1" id="re05-badge">
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span> Coincidencia 100% Exitosa
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm text-on-surface">
+<!-- Identity Record -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Identidad KYC Verificada</span>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Titular:</span>
+<span class="font-label-md text-label-md font-semibold text-right">MATÍAS IGNACIO SILVA VALDÉS</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">RUT:</span>
+<span class="font-label-md text-label-md font-semibold">16.482.910-K</span>
+</div>
+</div>
+<!-- Target Bank Record -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Titular Cuenta Bancaria</span>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Titular Cta:</span>
+<span class="font-label-md text-label-md font-semibold text-primary text-right">MATÍAS IGNACIO SILVA VALDÉS</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">RUT Registrado:</span>
+<span class="font-label-md text-label-md font-semibold text-primary">16.482.910-K</span>
+</div>
+</div>
+</div>
+<!-- Bank Form Inputs -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-xs">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Banco Receptor</label>
+<select class="h-12 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary">
+<option selected="">Banco de Chile / Edwards</option>
+<option>Banco Santander</option>
+<option>Banco Estado (CuentaRUT)</option>
+<option>BCI</option>
+<option>Scotiabank</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Tipo de Cuenta</label>
+<select class="h-12 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary">
+<option selected="">Cuenta Corriente</option>
+<option>Cuenta Vista / Nómina</option>
+<option>Cuenta de Ahorro</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Número de Cuenta</label>
+<input class="h-12 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="00-193-84021-08">
+</div>
+</div>
+</div>
+<!-- Deposit Speed Guarantee Notice -->
+<div class="p-space-md rounded-xl bg-secondary-container/30 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0 mt-0.5">bolt</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Liquidaciones Automáticas en menos de 24 Horas Hábiles</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Al haber validado el 100% de la identidad contra la entidad financiera, las ventas cobradas mediante NFC se acreditarán a las 06:00 AM del día siguiente sin retenciones manuales.</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-sm">
+<button class="w-full sm:w-auto px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors" onclick="goToStep(3)" type="button">
+          Revisar Cédula
+        </button>
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-transform active:scale-[0.98] flex items-center justify-center gap-space-xs shadow-md" onclick="finishKycFlow()" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Aprobar Terminal &amp; Comenzar Cobros</span>
+</button>
+</div>
+</section>
+<!-- STEP SUCCESS COMPLETED (Modal-like card state) -->
+<section class="flex-col items-center text-center py-space-lg gap-space-md flex hidden" id="step-view-success">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-primary shadow-md">
+<span class="material-symbols-outlined text-[36px]">done_all</span>
+</div>
+<div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">¡Terminal SoftPOS Habilitado!</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto mt-1">Tu cuenta ha sido validada según los requerimientos RE-01 a RE-05. Ya puedes recibir pagos con tarjeta de crédito, débito y prepago vía NFC.</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg max-w-sm w-full text-left flex flex-col gap-1 text-on-surface">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">ID Comercio:</span>
+<span class="font-bold">PF-CL-4029</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Depósito automático:</span>
+<span class="text-primary font-semibold">Activo (&lt;24h)</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Estado de Terminal:</span>
+<span class="text-primary font-semibold">Listo para cobro</span>
+</div>
+</div>
+<a class="mt-space-sm px-space-xl py-3.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md transition-transform active:scale-[0.98] flex items-center gap-space-xs" data-path="cobro-nfc-inmediato" href="#">
+<span class="material-symbols-outlined text-[20px]">contactless</span>
+<span>Ir a Cobro NFC Inmediato</span>
+</a>
+</section>
+</div>
+<!-- Reassuring Security Bottom Banner -->
+<div class="mt-space-lg max-w-[820px] mx-auto w-full flex items-center justify-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm text-center">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span>Protegido por biometría y cifrado bancario extremo a extremo</span>
+</div>
+</div>
+<script>
+  let currentStep = 2;
+  let timerInterval = null;
+  let remainingSeconds = 45;
+
+  function initOtpTimer() {
+    clearInterval(timerInterval);
+    remainingSeconds = 45;
+    const timerBox = document.getElementById('otp-timer-box');
+    const countdownEl = document.getElementById('otp-countdown');
+    const resendBtn = document.getElementById('btn-resend-otp');
+
+    timerBox.classList.remove('hidden');
+    resendBtn.classList.add('hidden');
+
+    timerInterval = setInterval(() => {
+      remainingSeconds--;
+      if (countdownEl) {
+        countdownEl.textContent = `00:${remainingSeconds < 10 ? '0' : ''}${remainingSeconds}`;
+      }
+      if (remainingSeconds <= 0) {
+        clearInterval(timerInterval);
+        timerBox.classList.add('hidden');
+        resendBtn.classList.remove('hidden');
+      }
+    }, 1000);
+  }
+
+  function resendOtp() {
+    initOtpTimer();
+    const feedback = document.getElementById('otp-status-feedback');
+    if (feedback) {
+      feedback.innerHTML = '<span class="material-symbols-outlined text-[16px]">check_circle</span> Nuevo código de 6 dígitos enviado exitosamente.';
+    }
+  }
+
+  function switchOtpChannel(channel) {
+    const tabSms = document.getElementById('tab-sms');
+    const tabEmail = document.getElementById('tab-email');
+    if (channel === 'sms') {
+      tabSms.className = "flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-xs transition-colors flex items-center justify-center gap-1";
+      tabEmail.className = "flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center gap-1";
+    } else {
+      tabEmail.className = "flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-xs transition-colors flex items-center justify-center gap-1";
+      tabSms.className = "flex-1 py-1.5 px-space-sm rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center gap-1";
+    }
+    initOtpTimer();
+  }
+
+  function goToStep(step) {
+    currentStep = step;
+    [1, 2, 3, 4].forEach(i => {
+      const view = document.getElementById(`step-view-${i}`);
+      const node = document.getElementById(`step-node-${i}`);
+      if (view) {
+        if (i === step) {
+          view.classList.remove('hidden');
+          view.classList.add('flex');
+        } else {
+          view.classList.remove('flex');
+          view.classList.add('hidden');
+        }
+      }
+      if (node) {
+        if (i < step) {
+          node.className = "w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm transition-all duration-300";
+          node.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span>';
+        } else if (i === step) {
+          node.className = "w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center ring-4 ring-primary/20 shadow-sm transition-all duration-300";
+        } else {
+          node.className = "w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center transition-all duration-300";
+        }
+      }
+    });
+
+    const successView = document.getElementById('step-view-success');
+    if (successView) successView.classList.add('hidden');
+
+    if (step === 2) {
+      initOtpTimer();
+    }
+  }
+
+  function completeOtpStep() {
+    goToStep(3);
+  }
+
+  function finishKycFlow() {
+    [1, 2, 3, 4].forEach(i => {
+      const view = document.getElementById(`step-view-${i}`);
+      if (view) view.classList.add('hidden');
+      const node = document.getElementById(`step-node-${i}`);
+      if (node) {
+        node.className = "w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm";
+        node.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span>';
+      }
+    });
+    const successView = document.getElementById('step-view-success');
+    if (successView) {
+      successView.classList.remove('hidden');
+      successView.classList.add('flex');
+    }
+  }
+
+  // Interactive OTP auto-focus next
+  document.addEventListener('DOMContentLoaded', () => {
+    initOtpTimer();
+    const inputs = document.querySelectorAll('.otp-input');
+    inputs.forEach((input, index) => {
+      input.addEventListener('keyup', (e) => {
+        if (e.key >= '0' && e.key <= '9') {
+          if (index < inputs.length - 1) inputs[index + 1].focus();
+        } else if (e.key === 'Backspace') {
+          if (index > 0 && !input.value) inputs[index - 1].focus();
+        }
+      });
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest mt-space-xl shadow-[0_-1px_8px_rgba(0,0,0,0.03)]"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant"><div class="flex flex-wrap items-center justify-center md:justify-start gap-space-lg"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">verified_user</span><span class="font-label-sm text-label-sm font-semibold">PCI DSS Certified Level 1</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">account_balance</span><span class="font-label-sm text-label-sm font-semibold">Depósito Bancario 24h</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2024 PayFácil Inc.</span></div></div></footer>
+
+</body></html>

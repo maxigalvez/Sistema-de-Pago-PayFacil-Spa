@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"surface-container":"#eaedff","secondary-container":"#6cf8bb","surface-container-low":"#f2f3ff","error-container":"#ffdad6","surface-tint":"#006c4a","outline-variant":"#bccac0","on-background":"#131b2e","primary-container":"#00855d","on-surface-variant":"#3d4a42","inverse-surface":"#283044","inverse-primary":"#68dba9","on-error-container":"#93000a","inverse-on-surface":"#eef0ff","tertiary-fixed":"#b0f0d6","error":"#ba1a1a","on-primary-container":"#f5fff7","surface":"#faf8ff","primary-fixed-dim":"#68dba9","on-surface":"#131b2e","outline":"#6d7a72","on-secondary-fixed":"#002113","primary-fixed":"#85f8c4","on-primary-fixed-variant":"#005137","secondary-fixed":"#6ffbbe","primary":"#006948","surface-bright":"#faf8ff","on-error":"#ffffff","surface-variant":"#dae2fd","on-secondary-fixed-variant":"#005236","on-secondary-container":"#00714d","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#4edea3","on-tertiary":"#ffffff","tertiary":"#286652","surface-container-high":"#e2e7ff","surface-container-highest":"#dae2fd","on-tertiary-fixed":"#002117","on-tertiary-fixed-variant":"#0b513d","on-tertiary-container":"#f5fff8","tertiary-fixed-dim":"#95d3ba","on-secondary":"#ffffff","on-primary-fixed":"#002114","on-primary":"#ffffff","surface-dim":"#d2d9f4","background":"#faf8ff","tertiary-container":"#43806a","secondary":"#006c49"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-tablet":"1.5rem","margin-desktop":"2rem","margin":"1rem","space-sm":"0.5rem","space-md":"1rem","space-xs":"0.25rem","gutter":"1rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter-desktop":"1.5rem"},"fontFamily":{"label-md":["Inter"],"body-lg":["Inter"],"display-currency":["Plus Jakarta Sans"],"body-md":["Inter"],"label-sm":["Inter"],"keypad-num":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"display-currency-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"label-lg":["Inter"],"headline-lg":["Plus Jakarta Sans"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"display-currency":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"keypad-num":["28px",{"lineHeight":"32px","fontWeight":"500"}],"headline-xl-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-currency-mobile":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[20px]">contactless</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">PayFácil</span><span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-1.5 py-0.5 rounded">SoftPOS</span></div><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Chile · Red de Pagos</span></div></div><div class="hidden md:flex items-center gap-6"><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-sm text-label-sm">TLS 1.3 · Cumplimiento PCI-DSS Nivel 1</span><span class="material-symbols-outlined text-[16px] text-primary">verified_user</span></div><nav class="flex items-center gap-2" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"></nav></div><div class="flex items-center gap-3"><div class="flex md:hidden items-center gap-1 text-primary pr-2"><span class="material-symbols-outlined text-[18px]">lock</span><span class="font-label-sm text-label-sm font-semibold">Seguro</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-1 flex flex-col justify-center"><div class="flex flex-col w-full">
+<!-- Subtle decorative ambient elements -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 right-12 w-96 h-96 bg-primary-fixed/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-1/2 -left-20 w-80 h-80 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<!-- Stepper / Onboarding Flow Header -->
+<section class="mb-space-xl">
+<div class="max-w-3xl mb-space-lg">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm mb-space-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>Alta de Comercio 100% Digital · Chile</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Crea tu Cuenta Comercial PayFácil</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+            Comienza a cobrar con tecnología SoftPOS NFC desde tu smartphone hoy mismo sin costos fijos ni terminales adicionales.
+          </p>
+</div>
+<!-- Horizontal Stepper Responsive -->
+<nav aria-label="Progreso de Onboarding" class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Paso 1 (Activo) -->
+<li class="flex items-center gap-3 bg-surface-container-low p-space-sm rounded-lg">
+<div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-md text-headline-md flex-shrink-0 shadow-sm">
+                1
+              </div>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Paso 1 · Activo</span>
+<p class="font-label-md text-label-md text-on-surface truncate font-semibold">Datos Personales y Acceso</p>
+</div>
+</li>
+<!-- Paso 2 (Próximo) -->
+<li class="flex items-center gap-3 p-space-sm rounded-lg opacity-70">
+<div class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-headline-md text-headline-md flex-shrink-0">
+                2
+              </div>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Paso 2</span>
+<p class="font-label-md text-label-md text-on-surface truncate">Comercio y Rubro</p>
+</div>
+</li>
+<!-- Paso 3 (Próximo) -->
+<li class="flex items-center gap-3 p-space-sm rounded-lg opacity-70">
+<div class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-headline-md text-headline-md flex-shrink-0">
+                3
+              </div>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Paso 3</span>
+<p class="font-label-md text-label-md text-on-surface truncate">Validación KYC &amp; Cédula</p>
+</div>
+</li>
+<!-- Paso 4 (Próximo) -->
+<li class="flex items-center gap-3 p-space-sm rounded-lg opacity-70">
+<div class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-headline-md text-headline-md flex-shrink-0">
+                4
+              </div>
+<div class="min-w-0">
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Paso 4</span>
+<p class="font-label-md text-label-md text-on-surface truncate">Cuenta Bancaria 24h</p>
+</div>
+</li>
+</ol>
+</nav>
+</section>
+<!-- Main Layout: Form (Left 8 cols) + Value Stack (Right 4 cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Registration Form Container -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-md">
+<form class="flex flex-col gap-space-xl" id="registroPayfacilForm" onsubmit="event.preventDefault(); window.location.hash='#kyc-transicion';">
+<!-- SECCIÓN A: Datos del Titular / Representante -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md font-bold">A</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Datos del Titular / Representante Legal</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Información fiscal CMF</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Nombres y Apellidos -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface" for="nombreTitular">Nombres y Apellidos Completos *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">person</span>
+<input class="w-full h-12 pl-11 pr-4 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="nombreTitular" name="nombreTitular" placeholder="Ej. Constanza Silva Morales" required="" type="text">
+</div>
+</div>
+<!-- RUT con formato chileno -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface" for="rutTitular">RUT Titular *</label>
+<span class="font-label-sm text-label-sm text-primary font-medium hidden" id="rutFeedback">RUT Válido</span>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">badge</span>
+<input class="w-full h-12 pl-11 pr-4 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="rutTitular" maxlength="12" name="rutTitular" placeholder="16.482.903-K" required="" type="text">
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Con puntos y guión verificador</span>
+</div>
+<!-- Teléfono Celular -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="telefonoMovil">Teléfono Celular (Validación SMS) *</label>
+<div class="relative flex items-center">
+<div class="absolute left-3 flex items-center gap-1 text-on-surface-variant font-label-md text-label-md pointer-events-none">
+<span class="material-symbols-outlined text-[18px]">smartphone</span>
+<span>+56 9</span>
+</div>
+<input class="w-full h-12 pl-20 pr-4 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="telefonoMovil" maxlength="9" name="telefonoMovil" placeholder="8765 4321" required="" type="tel">
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Enviaremos código OTP en el paso KYC</span>
+</div>
+<!-- Email Comercial -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface" for="emailComercio">Correo Electrónico Comercial *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">alternate_email</span>
+<input class="w-full h-12 pl-11 pr-4 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="emailComercio" name="emailComercio" placeholder="contacto@tunegocio.cl" required="" type="email">
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Recibirás comprobantes de venta y resúmenes diarios</span>
+</div>
+</div>
+</div>
+<!-- SECCIÓN B: Datos del Negocio -->
+<div class="flex flex-col gap-space-md pt-space-md bg-surface-container-low/50 p-space-md rounded-xl">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md font-bold">B</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Datos del Negocio o Comercio</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Identidad SoftPOS</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Nombre Fantasía -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface" for="nombreNegocio">Razón Social o Nombre de Fantasía *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">storefront</span>
+<input class="w-full h-12 pl-11 pr-4 bg-surface-container-lowest text-on-surface rounded-lg font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="nombreNegocio" name="nombreNegocio" placeholder="Ej. Café &amp; Bistro Santiago" required="" type="text">
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Este nombre aparecerá en el voucher electrónico de tus clientes</span>
+</div>
+<!-- Tipo de Contribuyente -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="tipoContribuyente">Tipo de Contribuyente *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">corporate_fare</span>
+<select class="w-full h-12 pl-11 pr-10 bg-surface-container-lowest text-on-surface rounded-lg font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary appearance-none transition-all cursor-pointer" id="tipoContribuyente" name="tipoContribuyente" required="">
+<option disabled="" selected="" value="">Selecciona tu categoría</option>
+<option value="natural">Persona Natural con Giro / Boleta Honorarios</option>
+<option value="juridica">Persona Jurídica (SpA, Ltda, EIRL)</option>
+<option value="familiar">Microempresa Familiar (Ley MEF)</option>
+<option value="informal">Emprendimiento Inicial (Sin Inicio Actividades SII)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Giro Comercial -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="giroComercial">Giro o Rubro Comercial *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">category</span>
+<select class="w-full h-12 pl-11 pr-10 bg-surface-container-lowest text-on-surface rounded-lg font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary appearance-none transition-all cursor-pointer" id="giroComercial" name="giroComercial" required="">
+<option disabled="" selected="" value="">Selecciona actividad</option>
+<option value="gastronomia">Gastronomía, Cafetería y Restaurantes</option>
+<option value="minimarket">Minimarket, Botillería y Abarrotes</option>
+<option value="retail">Comercio Minorista / Vestuario</option>
+<option value="servicios">Servicios Profesionales y Técnicos</option>
+<option value="salud_belleza">Belleza, Estética y Bienestar</option>
+<option value="otro">Otro Rubro</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECCIÓN C: Credenciales de Acceso Seguras (RE-02) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md font-bold">C</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Credenciales de Acceso Seguras</h2>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span class="font-label-sm text-label-sm">Cifrado de Alto Nivel</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Contraseña -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="password">Crear Contraseña Maestra *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">key</span>
+<input class="w-full h-12 pl-11 pr-11 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="password" name="password" placeholder="••••••••••••" required="" type="password">
+<button aria-label="Mostrar u ocultar contraseña" class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors p-1" id="togglePasswordBtn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="eyeIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Confirmar Contraseña -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="passwordConfirm">Confirmar Contraseña *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">lock_reset</span>
+<input class="w-full h-12 pl-11 pr-11 bg-surface-container-low text-on-surface rounded-lg font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="passwordConfirm" name="passwordConfirm" placeholder="••••••••••••" required="" type="password">
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]" id="matchIcon">remove</span>
+</div>
+</div>
+</div>
+<!-- Indicadores de Contraseña en tiempo real -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Requisitos de seguridad mínimos:</span>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant transition-colors" id="ruleLength">
+<span class="material-symbols-outlined text-[16px] text-outline" id="iconLength">radio_button_unchecked</span>
+<span class="font-body-sm text-body-sm">8+ caracteres</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant transition-colors" id="ruleNumber">
+<span class="material-symbols-outlined text-[16px] text-outline" id="iconNumber">radio_button_unchecked</span>
+<span class="font-body-sm text-body-sm">Al menos 1 número</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant transition-colors" id="ruleUpper">
+<span class="material-symbols-outlined text-[16px] text-outline" id="iconUpper">radio_button_unchecked</span>
+<span class="font-body-sm text-body-sm">1 Mayúscula</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant transition-colors" id="ruleSymbol">
+<span class="material-symbols-outlined text-[16px] text-outline" id="iconSymbol">radio_button_unchecked</span>
+<span class="font-body-sm text-body-sm">1 Símbolo especial</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Casillas de Consentimiento Legal -->
+<div class="flex flex-col gap-3 pt-space-xs">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary focus:ring-offset-0 bg-surface-container cursor-pointer accent-primary" id="checkTerminos" name="checkTerminos" required="" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface leading-tight">
+                  Acepto los <a class="text-primary font-semibold underline underline-offset-2 hover:opacity-80" data-path="terminos-servicio" href="#">Términos de Servicio</a>, 
+                  la tarifa estándar SoftPOS del <strong class="text-on-surface font-semibold">1.77% + IVA</strong> por transacción sin costos fijos, y las <a class="text-primary font-semibold underline underline-offset-2 hover:opacity-80" data-path="privacidad-datos" href="#">Políticas de Privacidad</a>.
+                </span>
+</label>
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary focus:ring-offset-0 bg-surface-container cursor-pointer accent-primary" id="checkKyc" name="checkKyc" required="" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface leading-tight">
+                  Autorizo el proceso de <strong class="text-on-surface font-semibold">Validación Biométrica de Identidad (KYC)</strong> y cotejo de antecedentes comerciales conforme a las directrices de la Comisión para el Mercado Financiero (CMF) y estándares de prevención de lavado de activos.
+                </span>
+</label>
+</div>
+<!-- Botón de Acción Principal y Siguiente Paso -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<!-- Banner informativo previo al KYC -->
+<div class="flex items-center gap-3 p-space-sm bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm font-semibold text-on-surface">Paso Inmediato: Validación Biométrica (RE-04 / RE-05)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ten a mano tu cédula de identidad vigente y tu cámara disponible para la prueba selfie de vida.</p>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary py-4 px-6 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 shadow-md hover:shadow-lg active:scale-[0.99] transition-all" id="submitBtn" type="submit">
+<span>Crear Cuenta y Continuar a Validación de Identidad (KYC)</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<div class="text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  ¿Ya tienes una cuenta comercial PayFácil? 
+                  <a class="text-primary font-semibold hover:underline ml-1" data-path="login" href="#">Inicia sesión aquí</a>
+</p>
+</div>
+</div>
+</form>
+</div>
+<!-- Right Side: Value Proposition, Trust Badges, Transparent Rates -->
+<aside class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- SoftPOS Feature Card with Visual Context -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md overflow-hidden relative">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Ventajas PayFácil</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Sin Maquinita</span>
+</div>
+<!-- Image preview of merchant SoftPOS context -->
+<div class="relative w-full h-44 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An artisanal coffee shop owner in Santiago Chile smiling while effortlessly accepting an NFC tap payment with a sleek modern smartphone held in hand over a rustic wooden counter, warm inviting morning light, editorial fintech photograph, soft teal and mint accents in the cafe interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH4RRm8Q0ytqDQvhThom5kTy95GmV_qLB-KSojHpZQEm5stSzMH5xTP4lwxIg6lAVo9WN-BOr3T7FSxwLZm9TkUh3YbaM4k9IKSjhLOvNdcxt16eD9DfdKunTyoPxwOG2mEjMQYRMQxCGmlxUAz0Yj0ST6oU-urNJBpCjMNWNapUFvvvt1I7lB8YQ4fUcKX37Rx5I2WIRNrwdSUOvWTZ4VV_SFHiZ7zdJLJxXb5q9L">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end p-space-sm">
+<div class="flex items-center gap-2 text-inverse-on-surface">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">contactless</span>
+<span class="font-label-md text-label-md font-medium">Cobro Contactless directo en tu móvil</span>
+</div>
+</div>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">100% Digital y Libre de Equipos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sin arriendos mensuales de hardware, sin cables ni contratos de permanencia forzada.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Activación NFC en minutos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Superada la verificación biométrica KYC, tu teléfono queda habilitado para cobrar tarjetas Visa y Mastercard.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Liquidación en 24 Horas Hábiles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Transferencia directa a cualquier cuenta bancaria chilena (Cuenta Corriente o CuentaRUT).</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Fee Transparency Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px]">price_check</span>
+<h3 class="font-headline-md text-headline-md">Tarifa Simple y Clara</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sin letra chica ni costos ocultos de mantención de plataforma.</p>
+<div class="bg-surface-container-lowest p-space-md rounded-lg flex items-baseline justify-between shadow-sm mt-1">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Comisión por venta</span>
+<span class="font-headline-xl text-headline-xl text-primary font-bold">1,77%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">+ IVA</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Débito &amp; Crédito</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm px-1">
+<span>Costo mensual fijo: <strong>$0 CLP</strong></span>
+<span>Costo por retiro: <strong>$0 CLP</strong></span>
+</div>
+</div>
+<!-- Trust & Compliance Badges -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Seguridad y Respaldo Institucional</span>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex items-center gap-2 p-2 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary text-[20px]">encrypted</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm font-semibold text-on-surface truncate">Cifrado 256-bit</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[10px]">End-to-End</p>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary text-[20px]">policy</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm font-semibold text-on-surface truncate">Norma CMF</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[10px]">Ley Fintech Chile</p>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[20px]">security</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm font-semibold text-on-surface truncate">PCI-DSS Nivel 1</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[10px]">Certificación Máxima</p>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[20px]">contactless</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm font-semibold text-on-surface truncate">EMVCo SoftPOS</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[10px]">Visa &amp; MC</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Merchant Testimonial Teaser Card -->
+<div class="bg-surface-container p-space-md rounded-xl flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover flex-shrink-0" data-alt="Close-up portrait of a cheerful young Chilean female bakery shop owner with an apron in Valparaíso, natural daylight, candid authentic expression, high detail photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc3QK-8_VwLwnAGLsuUnp6p0XY4sMb5TlhuliNfdth87y3A4Qit4YqBabqdvJfvKSzIyXzeByDlgbmUQJJ-bwvxldqKbIT4-mE55FpiJNE6eaqpzUEpLZThFyOH_YUXLScB3BaJQEJDfqmyobVwvCLQgFVyjxEVNXBvLToNP9ubFY3U9KIlx6TENRkZ7u2KGSzpPCY1o_H4nqgH94rfOy7CL6XV6i78e9zSsuOXrEy">
+<div class="min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface italic line-clamp-2">"Dejé el arriendo de terminales caros. Con PayFácil cobro con mi propio teléfono en segundos."</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold mt-0.5 block">— Marcela T., Repostería Dulce Sur</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript logic for Chilean RUT formatting and dynamic password validation -->
+<script>
+    (function initRegistrationScripts() {
+      // 1. Chilean RUT Formatter & DV Validator
+      const rutInput = document.getElementById('rutTitular');
+      const rutFeedback = document.getElementById('rutFeedback');
+
+      function formatRut(raw) {
+        let value = raw.replace(/[^0-9kK]/g, '').toUpperCase();
+        if (value.length <= 1) return value;
+        const dv = value.slice(-1);
+        const rutNumbers = value.slice(0, -1);
+        let formatted = '';
+        let count = 0;
+        for (let i = rutNumbers.length - 1; i >= 0; i--) {
+          formatted = rutNumbers[i] + formatted;
+          count++;
+          if (count === 3 && i !== 0) {
+            formatted = '.' + formatted;
+            count = 0;
+          }
+        }
+        return formatted + '-' + dv;
+      }
+
+      function checkRutValid(rutString) {
+        const clean = rutString.replace(/[\.\-]/g, '').toUpperCase();
+        if (clean.length < 8) return false;
+        const body = clean.slice(0, -1);
+        const dv = clean.slice(-1);
+        let sum = 0;
+        let mul = 2;
+        for (let i = body.length - 1; i >= 0; i--) {
+          sum += parseInt(body[i], 10) * mul;
+          mul = mul === 7 ? 2 : mul + 1;
+        }
+        const expectedDv = 11 - (sum % 11);
+        const computed = expectedDv === 11 ? '0' : expectedDv === 10 ? 'K' : expectedDv.toString();
+        return computed === dv;
+      }
+
+      if (rutInput) {
+        rutInput.addEventListener('input', (e) => {
+          const formatted = formatRut(e.target.value);
+          e.target.value = formatted;
+          if (formatted.length >= 11) {
+            if (checkRutValid(formatted)) {
+              rutFeedback.classList.remove('hidden');
+              rutFeedback.textContent = '✓ RUT Válido';
+              rutFeedback.className = 'font-label-sm text-label-sm text-primary font-semibold';
+            } else {
+              rutFeedback.classList.remove('hidden');
+              rutFeedback.textContent = 'RUT inválido';
+              rutFeedback.className = 'font-label-sm text-label-sm text-error font-medium';
+            }
+          } else {
+            rutFeedback.classList.add('hidden');
+          }
+        });
+      }
+
+      // 2. Password Strength Indicators in Real Time
+      const passwordInput = document.getElementById('password');
+      const confirmInput = document.getElementById('passwordConfirm');
+      const toggleBtn = document.getElementById('togglePasswordBtn');
+      const eyeIcon = document.getElementById('eyeIcon');
+      const matchIcon = document.getElementById('matchIcon');
+
+      const iconLength = document.getElementById('iconLength');
+      const iconNumber = document.getElementById('iconNumber');
+      const iconUpper = document.getElementById('iconUpper');
+      const iconSymbol = document.getElementById('iconSymbol');
+
+      const ruleLength = document.getElementById('ruleLength');
+      const ruleNumber = document.getElementById('ruleNumber');
+      const ruleUpper = document.getElementById('ruleUpper');
+      const ruleSymbol = document.getElementById('ruleSymbol');
+
+      function updateRule(elem, iconElem, isValid) {
+        if (isValid) {
+          iconElem.textContent = 'check_circle';
+          iconElem.className = 'material-symbols-outlined text-[16px] text-primary';
+          elem.className = 'flex items-center gap-1.5 text-primary font-medium';
+        } else {
+          iconElem.textContent = 'radio_button_unchecked';
+          iconElem.className = 'material-symbols-outlined text-[16px] text-outline';
+          elem.className = 'flex items-center gap-1.5 text-on-surface-variant';
+        }
+      }
+
+      if (passwordInput) {
+        passwordInput.addEventListener('input', (e) => {
+          const val = e.target.value;
+          updateRule(ruleLength, iconLength, val.length >= 8);
+          updateRule(ruleNumber, iconNumber, /[0-9]/.test(val));
+          updateRule(ruleUpper, iconUpper, /[A-Z]/.test(val));
+          updateRule(ruleSymbol, iconSymbol, /[^A-Za-z0-9]/.test(val));
+          checkMatch();
+        });
+      }
+
+      function checkMatch() {
+        if (!confirmInput) return;
+        if (!confirmInput.value) {
+          matchIcon.textContent = 'remove';
+          matchIcon.className = 'material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]';
+          return;
+        }
+        if (confirmInput.value === passwordInput.value) {
+          matchIcon.textContent = 'check_circle';
+          matchIcon.className = 'material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-primary text-[20px]';
+        } else {
+          matchIcon.textContent = 'cancel';
+          matchIcon.className = 'material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-error text-[20px]';
+        }
+      }
+
+      if (confirmInput) {
+        confirmInput.addEventListener('input', checkMatch);
+      }
+
+      if (toggleBtn && passwordInput) {
+        toggleBtn.addEventListener('click', () => {
+          const isText = passwordInput.getAttribute('type') === 'text';
+          passwordInput.setAttribute('type', isText ? 'password' : 'text');
+          eyeIcon.textContent = isText ? 'visibility' : 'visibility_off';
+        });
+      }
+
+      // Phone formatting simple helper
+      const telInput = document.getElementById('telefonoMovil');
+      if (telInput) {
+        telInput.addEventListener('input', (e) => {
+          let digits = e.target.value.replace(/\D/g, '');
+          if (digits.length > 8) digits = digits.slice(0, 8);
+          if (digits.length > 4) {
+            e.target.value = digits.slice(0, 4) + ' ' + digits.slice(4);
+          } else {
+            e.target.value = digits;
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest mt-auto"><div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg"><div class="flex flex-col lg:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center justify-center lg:justify-start gap-space-md text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[20px]">security</span><span class="font-label-sm text-label-sm">Certificación Transbank &amp; CMF Chile</span></div><span class="hidden sm:inline text-outline-variant">•</span><div class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">verified</span><span class="font-label-sm text-label-sm">Protección Anti-Fraude EMV Contactless</span></div><span class="hidden sm:inline text-outline-variant">•</span><span class="font-body-sm text-body-sm text-on-surface-variant">Soporte Comercios: 600 800 2000</span></div><div class="flex flex-wrap items-center justify-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" data-path="terminos-servicio" href="#">Términos de Servicio</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="privacidad-datos" href="#">Privacidad de Datos</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="estado-servicios" href="#">Estado de Red</a><span class="text-outline-variant">•</span><span class="text-on-surface-variant">© 2024 PayFácil SpA. Santiago, Chile.</span></div></div></div></footer>
+
+</body></html>

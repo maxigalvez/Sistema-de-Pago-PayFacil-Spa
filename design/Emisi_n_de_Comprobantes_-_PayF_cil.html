@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'on-error': '#ffffff', 'on-secondary-fixed': '#002113', 'primary': '#006948', 'tertiary': '#286652', 'primary-fixed': '#85f8c4', 'surface-container-low': '#f2f3ff', 'surface-dim': '#d2d9f4', 'surface-container': '#eaedff', 'on-primary': '#ffffff', 'surface-tint': '#006c4a', 'surface-container-highest': '#dae2fd', 'on-tertiary-fixed-variant': '#0b513d', 'on-secondary-container': '#00714d', 'on-background': '#131b2e', 'tertiary-container': '#43806a', 'outline': '#6d7a72', 'surface-bright': '#faf8ff', 'surface-variant': '#dae2fd', 'primary-fixed-dim': '#68dba9', 'inverse-surface': '#283044', 'error': '#ba1a1a', 'error-container': '#ffdad6', 'inverse-primary': '#68dba9', 'primary-container': '#00855d', 'outline-variant': '#bccac0', 'secondary-fixed': '#6ffbbe', 'surface-container-lowest': '#ffffff', 'on-secondary-fixed-variant': '#005236', 'on-tertiary-container': '#f5fff8', 'secondary-container': '#6cf8bb', 'on-surface': '#131b2e', 'secondary-fixed-dim': '#4edea3', 'surface': '#faf8ff', 'background': '#faf8ff', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'surface-container-high': '#e2e7ff', 'on-error-container': '#93000a', 'tertiary-fixed': '#b0f0d6', 'on-primary-container': '#f5fff7', 'on-tertiary-fixed': '#002117', 'on-surface-variant': '#3d4a42', 'on-primary-fixed': '#002114', 'inverse-on-surface': '#eef0ff', 'on-primary-fixed-variant': '#005137', 'secondary': '#006c49', 'tertiary-fixed-dim': '#95d3ba' }, 'borderRadius': { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, 'spacing': { 'space-sm': '0.5rem', 'margin': '1rem', 'gutter-desktop': '1.5rem', 'space-xl': '2.5rem', 'space-xs': '0.25rem', 'margin-tablet': '1.5rem', 'space-lg': '1.5rem', 'space-md': '1rem', 'margin-desktop': '2rem', 'gutter': '1rem' }, 'fontFamily': { 'headline-lg': ['Plus Jakarta Sans'], 'body-lg': ['Inter'], 'label-lg': ['Inter'], 'headline-md': ['Plus Jakarta Sans'], 'body-sm': ['Inter'], 'display-currency': ['Plus Jakarta Sans'], 'label-sm': ['Inter'], 'body-md': ['Inter'], 'label-md': ['Inter'], 'display-currency-mobile': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-xl-mobile': ['Plus Jakarta Sans'], 'keypad-num': ['Plus Jakarta Sans'] }, 'fontSize': { 'headline-lg': ['24px', { 'lineHeight': '32px', 'letterSpacing': '-0.01em', 'fontWeight': '600' }], 'body-lg': ['16px', { 'lineHeight': '24px', 'fontWeight': '400' }], 'label-lg': ['14px', { 'lineHeight': '20px', 'letterSpacing': '0.01em', 'fontWeight': '600' }], 'headline-md': ['20px', { 'lineHeight': '28px', 'fontWeight': '600' }], 'body-sm': ['12px', { 'lineHeight': '16px', 'fontWeight': '400' }], 'display-currency': ['56px', { 'lineHeight': '64px', 'letterSpacing': '-0.03em', 'fontWeight': '700' }], 'label-sm': ['11px', { 'lineHeight': '14px', 'letterSpacing': '0.04em', 'fontWeight': '600' }], 'body-md': ['14px', { 'lineHeight': '20px', 'fontWeight': '400' }], 'label-md': ['12px', { 'lineHeight': '16px', 'letterSpacing': '0.02em', 'fontWeight': '600' }], 'display-currency-mobile': ['40px', { 'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700' }], 'headline-xl': ['32px', { 'lineHeight': '40px', 'letterSpacing': '-0.02em', 'fontWeight': '700' }], 'headline-xl-mobile': ['26px', { 'lineHeight': '34px', 'letterSpacing': '-0.01em', 'fontWeight': '700' }], 'keypad-num': ['28px', { 'lineHeight': '32px', 'fontWeight': '500' }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop max-w-[1200px] mx-auto flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="PayFácil Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtWiMCoGVK8wM4kBqHNSEx7_HiLFb7d_rwTJAK-_U93UED1PcRimQXIp8dfSfegC7tsp_bT9mJzoNLVsmOLoGEfEnZOUYl__99NXZ2caFZymYftisjx5vrD2wOOuQy7Y8b3NWo_rD1g49jcjgEnWY8dhl5PGJaEaMLZ_4KlWsHbueHZUZJkIyFh4RVAUabA-MbhFr5YrIKlRgEEX2qLBVa1A6Q7eftBun_yLegnUC_"><span class="font-headline-md text-headline-md tracking-tight text-primary">PayFácil</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-1 bg-secondary-container/40 rounded-full"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-secondary-fixed-variant">Terminal Activo (NFC Listo)</span></div></div><div class="flex items-center gap-space-md"><button class="hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Modo de Operación" type="button"><span class="material-symbols-outlined text-[18px]">sync_alt</span><span class="font-label-sm text-label-sm">Modo Mostrador</span></button><div class="relative group pl-space-xs"><button aria-expanded="false" aria-haspopup="true" class="flex items-center gap-space-sm focus:outline-none rounded-lg p-1 hover:bg-surface-container-low transition-colors text-left" type="button"><div class="text-right hidden md:block leading-tight"><p class="font-label-md text-label-md text-on-surface font-semibold">Café &amp; Bistro Santiago</p><p class="font-label-sm text-label-sm text-on-surface-variant">Terminal #4029</p></div><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-MG8DBrEeHuf22VH_NRLVtOS_i2dLRrc5hvYnki3OPGMDbYbtfeNOkT9Us2f9JW02QD6dgZqPMvUzkiS7krXNWC7KfZEjfvtVMUnnRcGKnpGOgC9AwT8DHP0oUW2kNUrCnL0OrnOe8Jxbr13YWTFQ4cvXSQ601BaRom_9IEK1OWpc02avP-TDbzDfDkmySklyao7F80uqDh7RgwKGHgcsV2-cLjbSX133dC0KFprp"><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-primary ring-2 ring-surface"></span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-transform group-hover:rotate-180 duration-300 hidden sm:inline-block">expand_more</span></button><div class="absolute right-0 top-full mt-2 w-72 bg-surface-container-lowest rounded-xl shadow-2xl border border-surface-container-high py-space-sm z-50 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto focus-within:opacity-100 focus-within:pointer-events-auto transition-all duration-300 transform group-hover:translate-y-0 translate-y-2"><div class="px-space-md py-space-sm mx-space-sm rounded-lg bg-surface-container-low/70 mb-space-sm border border-surface-container-low"><div class="flex items-center justify-between mb-1"><span class="font-label-sm text-label-sm text-on-surface-variant">Saldo Disponible</span><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-secondary-container/40 text-on-secondary-fixed-variant">Liquidación 24h</span></div><div class="font-headline-md text-headline-md font-bold text-primary">$2.485.900 <span class="text-xs font-normal text-on-surface-variant">CLP</span></div></div><div class="py-1 border-b border-surface-container-low"><a class="flex items-center gap-space-sm px-space-md py-2 font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" href="#"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">storefront</span><span>Mis Comercios &amp; Terminales</span></a><a class="flex items-center gap-space-sm px-space-md py-2 font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" href="#"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">manage_accounts</span><span>Ajustes de Perfil</span></a></div><div class="pt-1"><a class="flex items-center gap-space-sm px-space-md py-2 font-label-md text-label-md text-error hover:bg-surface-container-low transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Cerrar Sesión</span></a></div></div></div></div></div><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop max-w-[1200px] mx-auto"><nav class="flex items-center gap-space-lg overflow-x-auto h-11" data-active-classes="text-primary border-b-2 border-primary font-semibold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors pb-2.5 whitespace-nowrap" data-path="cobro-nfc-inmediato" href="#">Cobro NFC Inmediato</a><a aria-current="page" class="transition-colors pb-2.5 whitespace-nowrap text-primary border-b-2 border-primary font-semibold" data-path="historial-&amp;-comprobantes" href="#">Historial &amp; Comprobantes</a></nav></div></header><main class="w-full pt-32 flex-1 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop"><div class="flex flex-col w-full pb-space-xl">
+<!-- Status Feedback Banner (Dynamic simulation) -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-space-sm px-space-md py-space-sm bg-inverse-surface text-inverse-on-surface rounded-xl shadow-xl" id="toastNotification">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]" id="toastIcon">check_circle</span>
+<span class="font-label-md text-label-md" id="toastMessage">Comprobante enviado exitosamente</span>
+</div>
+<!-- Operational Flow Header / Context Info -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-primary font-semibold tracking-wider uppercase">Transacción Aprobada</span>
+<span class="text-outline-variant font-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auth #AUT-892410-CL</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Emisión de Comprobante Digital</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Entrega inmediata al cliente mediante canales directos o lectura directa en pantalla.</p>
+</div>
+<!-- Quick Actions Pills -->
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<div class="flex items-center gap-space-xs px-space-md py-2 rounded-full bg-secondary-container/30 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-md text-label-md font-semibold">Válido SII (DTE #003492)</span>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface transition-colors" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span class="font-label-md text-label-md">Imprimir Térmica</span>
+</button>
+</div>
+</div>
+<!-- Main Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT PANEL: Interactive Digital Receipt Preview (5 Columns) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Skeuomorphic Abstracted Receipt Card -->
+<div class="relative bg-surface-container-lowest rounded-xl shadow-md overflow-hidden transition-all duration-300">
+<!-- Perforated top notch illusion -->
+<div class="h-3 w-full bg-surface-container-low flex justify-between items-center px-2">
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mt-2"></div>
+</div>
+<div class="p-space-lg flex flex-col">
+<!-- Merchant Identity Branding -->
+<div class="flex items-start justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary shadow-sm overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Minimalist and modern artisan bistro cafe logo with modern typography coffee icon in deep forest green emerald style for Cafe y Bistro Santiago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0F_3BiuyoprJsGJzJQR1D9iiXBw063Zxs9FYlagceKawtY0SbV3_c3m__WmCfH29a4zMBpGwB4ycBBsEQKjhS8rEg1zU26zWY-tCd0sEh3C8vca6dVwha8BjXFX0zr0He4tSS6jqf6LwS-Q2hjhoziaNgx_JCwe0cLOG05rixuH1tnAhNxKYT1Jtm7nC2ITvtaTPEqKLbB9ssFR84HYzHas5NLdCi1xlYXxrxtwAk">
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface leading-tight">Café &amp; Bistro Santiago</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">RUT 77.491.204-K • Casa Matriz Providencia</p>
+</div>
+</div>
+<span class="px-2 py-1 rounded-md bg-secondary-container/40 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold uppercase tracking-wider">
+              Copia Cliente
+            </span>
+</div>
+<!-- Total Amount Hero Presentation -->
+<div class="my-space-md py-space-md px-space-md rounded-xl bg-surface-container-low/70 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Monto Total Pagado</span>
+<div class="flex items-baseline gap-space-xs text-primary">
+<span class="font-headline-md text-headline-md font-semibold">$</span>
+<span class="font-display-currency text-display-currency tracking-tight">18.500</span>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-medium mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Operación Exitosa en Línea
+            </span>
+</div>
+<!-- Transaction Vital Specs -->
+<div class="space-y-2 py-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Fecha &amp; Hora:</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">18 Oct 2024 - 15:42</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Método de Pago:</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">contactless</span>
+                NFC Contactless - Visa Débito **** 4092
+              </span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Código Autorización:</span>
+<span class="font-label-md text-label-md font-mono text-on-surface font-semibold">#940212</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Terminal &amp; Operador:</span>
+<span class="text-on-surface">Terminal #4029 (Caja 02)</span>
+</div>
+</div>
+<!-- Dashed divider -->
+<div class="my-space-md flex items-center gap-1">
+<div class="flex-1 border-b border-dashed border-outline-variant"></div>
+<span class="font-label-sm text-label-sm text-outline px-1 uppercase tracking-widest">Detalle</span>
+<div class="flex-1 border-b border-dashed border-outline-variant"></div>
+</div>
+<!-- Products / Services Detail Breakdown -->
+<div class="space-y-space-sm">
+<div class="flex justify-between items-start text-on-surface">
+<div class="flex gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">2x</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Flat White Doble Selección</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Leche vegetal de avena barista</p>
+</div>
+</div>
+<span class="font-label-md text-label-md font-semibold">$7.600</span>
+</div>
+<div class="flex justify-between items-start text-on-surface">
+<div class="flex gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">1x</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Avocado Toast con Huevo Poché</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pan masa madre integral de centeno</p>
+</div>
+</div>
+<span class="font-label-md text-label-md font-semibold">$6.900</span>
+</div>
+<div class="flex justify-between items-start text-on-surface">
+<div class="flex gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">1x</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Croissant de Almendras Artesanal</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Horneado fresco de la tarde</p>
+</div>
+</div>
+<span class="font-label-md text-label-md font-semibold">$4.000</span>
+</div>
+</div>
+<!-- Tax Subtotal Calculation -->
+<div class="mt-space-md pt-space-sm bg-surface-container-low/40 rounded-lg p-space-sm space-y-1 font-body-sm text-body-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal Neto</span>
+<span>$15.546</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>IVA (19%)</span>
+<span>$2.954</span>
+</div>
+<div class="flex justify-between text-on-surface font-semibold pt-1">
+<span>Total Pagado</span>
+<span class="text-primary font-bold">$18.500</span>
+</div>
+</div>
+<!-- Stamp / Security Hash footer -->
+<div class="mt-space-lg pt-space-sm flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">security</span>
+<span class="font-label-sm text-label-sm font-mono">TIMBRE ELECTRONICO SII</span>
+</div>
+<span class="font-label-sm text-label-sm font-mono text-outline">f7a9::3c92::8b01</span>
+</div>
+</div>
+<!-- Perforated bottom serration -->
+<div class="h-3 w-full bg-surface-container-low flex justify-between items-center px-2">
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-surface -mb-2"></div>
+</div>
+</div>
+<!-- Quick receipt preview actions -->
+<div class="flex items-center justify-between px-space-sm text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">touch_app</span> Toca para ampliar vista
+        </span>
+<button class="font-label-sm text-label-sm text-primary font-semibold hover:underline flex items-center gap-1" onclick="toggleCustomizeModal()" type="button">
+<span class="material-symbols-outlined text-[16px]">settings</span> Configurar logo o pie
+        </button>
+</div>
+</div>
+<!-- RIGHT PANEL: Dispatch Actions & Recent Streams (7 Columns) -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- DISPATCH MODULE (CRITERIO 2: Botones directos y destacados) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">send_to_mobile</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Enviar al Cliente</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Selecciona el canal preferido del comprador</p>
+</div>
+</div>
+<span class="hidden sm:inline-block px-space-sm py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+            Despacho Inmediato
+          </span>
+</div>
+<div class="space-y-space-md">
+<!-- CHANNEL 1: WhatsApp (Distinctive Emerald Action) -->
+<div class="p-space-md rounded-xl bg-surface-container-low/60 flex flex-col gap-space-sm transition-all hover:bg-surface-container-low">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-[#25D366] text-white flex items-center justify-center font-bold text-xs shadow-sm">
+<span class="material-symbols-outlined text-[15px]">chat</span>
+</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Compartir por WhatsApp</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-medium">Tasa de apertura 98%</span>
+</div>
+<form class="flex flex-col sm:flex-row gap-space-sm items-stretch" id="formWhatsapp" onsubmit="handleSendWhatsApp(event)">
+<div class="relative flex-1">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-on-surface-variant font-label-md text-label-md font-semibold">
+                  +56 9
+                </div>
+<input class="w-full h-12 pl-16 pr-space-md rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="inputPhone" pattern="[0-9]{8}" placeholder="8765 4321" required="" type="tel" value="8742 9012">
+</div>
+<button class="h-12 px-space-lg rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-space-xs transition-transform active:scale-[0.98] shadow-sm whitespace-nowrap" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Enviar por WhatsApp</span>
+</button>
+</form>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">bolt</span> Se enviará el resumen con enlace web seguro al PDF oficial.
+            </p>
+</div>
+<!-- CHANNEL 2: Correo Electrónico (Automated Dispatch) -->
+<div class="p-space-md rounded-xl bg-surface-container-low/60 flex flex-col gap-space-sm transition-all hover:bg-surface-container-low">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">mail</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Enviar por Correo Electrónico</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Con DTE XML adjunto</span>
+</div>
+<form class="flex flex-col sm:flex-row gap-space-sm items-stretch" id="formEmail" onsubmit="handleSendEmail(event)">
+<div class="relative flex-1">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">alternate_email</span>
+</div>
+<input class="w-full h-12 pl-10 pr-space-md rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="inputEmail" placeholder="cliente@ejemplo.cl" required="" type="email" value="carlos.mendoza@empresa.cl">
+</div>
+<button class="h-12 px-space-lg rounded-lg bg-surface-container-highest hover:bg-surface-container text-on-surface font-label-lg text-label-lg font-semibold flex items-center justify-center gap-space-xs transition-colors whitespace-nowrap" type="submit">
+<span class="material-symbols-outlined text-[18px]">forward_to_inbox</span>
+<span>Enviar Correo</span>
+</button>
+</form>
+</div>
+<!-- SECONDARY CHANNELS ROW (PDF & Instant QR) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<!-- Download PDF Button -->
+<button class="h-14 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between text-left group" onclick="handleDownloadPDF()" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary group-hover:scale-105 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[22px]">download</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Descargar PDF</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Copia local (68 KB)</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors text-[20px]">arrow_downward</span>
+</button>
+<!-- QR Code Button modal trigger -->
+<button class="h-14 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between text-left group" onclick="toggleQRModal(true)" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary group-hover:scale-105 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[22px]">qr_code_scanner</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Código QR en Pantalla</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Escaneo directo con cámara</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors text-[20px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- RECENT DISPATCH STREAM / AUDIT LOG SUMMARY -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">history</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Historial Reciente de Emisión</h3>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline" data-path="historial-&amp;-comprobantes" href="#">
+            Ver Registro Completo
+          </a>
+</div>
+<!-- Receipts Timeline Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-label-sm border-b border-surface-container-high">
+<th class="pb-2 font-semibold">FOLIO / HORA</th>
+<th class="pb-2 font-semibold">CLIENTE / DESTINO</th>
+<th class="pb-2 font-semibold">TOTAL</th>
+<th class="pb-2 font-semibold text-right">ESTADO DE ENVÍO</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-sm text-body-sm">
+<!-- Item 1: Reciente WhatsApp -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-space-sm">
+<div class="font-label-md text-label-md text-on-surface font-semibold">#003491</div>
+<div class="text-on-surface-variant text-[11px]">15:30 hrs</div>
+</td>
+<td class="py-space-sm">
+<div class="text-on-surface font-medium truncate max-w-[140px]">+56 9 9341 2280</div>
+<div class="text-on-surface-variant text-[11px]">Mesa 04 (Salón)</div>
+</td>
+<td class="py-space-sm font-label-md text-label-md font-semibold text-on-surface">
+                  $34.200
+                </td>
+<td class="py-space-sm text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                    Enviado por WhatsApp
+                  </span>
+</td>
+</tr>
+<!-- Item 2: Correo -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-space-sm">
+<div class="font-label-md text-label-md text-on-surface font-semibold">#003490</div>
+<div class="text-on-surface-variant text-[11px]">15:18 hrs</div>
+</td>
+<td class="py-space-sm">
+<div class="text-on-surface font-medium truncate max-w-[140px]">valeria.silva@outlook.cl</div>
+<div class="text-on-surface-variant text-[11px]">Barra Café</div>
+</td>
+<td class="py-space-sm font-label-md text-label-md font-semibold text-on-surface">
+                  $8.400
+                </td>
+<td class="py-space-sm text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">mark_email_read</span>
+                    Entregado por Correo
+                  </span>
+</td>
+</tr>
+<!-- Item 3: Escaneo QR -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-space-sm">
+<div class="font-label-md text-label-md text-on-surface font-semibold">#003489</div>
+<div class="text-on-surface-variant text-[11px]">14:55 hrs</div>
+</td>
+<td class="py-space-sm">
+<div class="text-on-surface font-medium">Escaneado QR Directo</div>
+<div class="text-on-surface-variant text-[11px]">Sin registro de contacto</div>
+</td>
+<td class="py-space-sm font-label-md text-label-md font-semibold text-on-surface">
+                  $12.900
+                </td>
+<td class="py-space-sm text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">qr_code_2</span>
+                    Leído en Pantalla
+                  </span>
+</td>
+</tr>
+<!-- Item 4: WhatsApp -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-space-sm">
+<div class="font-label-md text-label-md text-on-surface font-semibold">#003488</div>
+<div class="text-on-surface-variant text-[11px]">14:22 hrs</div>
+</td>
+<td class="py-space-sm">
+<div class="text-on-surface font-medium truncate max-w-[140px]">+56 9 7611 9832</div>
+<div class="text-on-surface-variant text-[11px]">Terraza Poniente</div>
+</td>
+<td class="py-space-sm font-label-md text-label-md font-semibold text-on-surface">
+                  $21.500
+                </td>
+<td class="py-space-sm text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                    Enviado por WhatsApp
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Terminal Batch Footnote -->
+<div class="mt-space-md pt-space-sm border-t border-surface-container-low flex flex-col sm:flex-row items-center justify-between text-on-surface-variant gap-2 font-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-[12px]">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+            Sincronización en la nube activa (Latencia 12ms)
+          </span>
+<span class="text-label-sm font-medium">
+            34 comprobantes emitidos hoy
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- QR CODE MODAL OVERLAY (Soporte Criterio 2) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/50 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="qrModal">
+<div class="relative w-full max-w-sm mx-4 bg-surface-container-lowest rounded-xl p-space-lg shadow-2xl flex flex-col items-center text-center transform scale-95 transition-transform duration-300" id="qrModalCard">
+<button aria-label="Cerrar ventana" class="absolute top-4 right-4 p-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="toggleQRModal(false)" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<div class="w-12 h-12 rounded-full bg-secondary-container/50 text-primary flex items-center justify-center mb-space-sm">
+<span class="material-symbols-outlined text-[28px]">qr_code_2</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Escanea el Comprobante</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">
+        Pide al cliente enfocar con la cámara de su smartphone para ver y guardar la boleta electrónica.
+      </p>
+<!-- High Contrast Simulated QR Visual with embedded logo mark -->
+<div class="p-space-md bg-white rounded-xl shadow-inner border border-surface-container-high flex flex-col items-center justify-center relative">
+<svg class="w-48 h-48 text-on-surface" fill="currentColor" viewBox="0 0 100 100">
+<!-- Outer Corner Top-Left -->
+<rect fill="#131b2e" height="26" rx="3" width="26" x="5" y="5"></rect>
+<rect fill="white" height="18" rx="2" width="18" x="9" y="9"></rect>
+<rect fill="#131b2e" height="10" rx="1" width="10" x="13" y="13"></rect>
+<!-- Outer Corner Top-Right -->
+<rect fill="#131b2e" height="26" rx="3" width="26" x="69" y="5"></rect>
+<rect fill="white" height="18" rx="2" width="18" x="73" y="9"></rect>
+<rect fill="#131b2e" height="10" rx="1" width="10" x="77" y="13"></rect>
+<!-- Outer Corner Bottom-Left -->
+<rect fill="#131b2e" height="26" rx="3" width="26" x="5" y="69"></rect>
+<rect fill="white" height="18" rx="2" width="18" x="9" y="73"></rect>
+<rect fill="#131b2e" height="10" rx="1" width="10" x="13" y="77"></rect>
+<!-- Data Grid Pattern Modules -->
+<rect fill="#131b2e" height="5" rx="1" width="5" x="36" y="8"></rect>
+<rect fill="#131b2e" height="5" rx="1" width="8" x="46" y="8"></rect>
+<rect fill="#131b2e" height="5" rx="1" width="5" x="58" y="8"></rect>
+<rect fill="#006948" height="6" rx="1" width="6" x="36" y="18"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="12" x="48" y="18"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="6" x="8" y="36"></rect>
+<rect fill="#131b2e" height="5" rx="1" width="12" x="18" y="36"></rect>
+<rect fill="#006948" height="8" rx="1" width="8" x="8" y="48"></rect>
+<rect fill="#131b2e" height="12" rx="1" width="6" x="20" y="48"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="8" x="72" y="36"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="6" x="84" y="36"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="14" x="70" y="46"></rect>
+<rect fill="#006948" height="14" rx="1" width="6" x="88" y="46"></rect>
+<!-- Center Payload -->
+<rect fill="#006948" height="32" rx="4" width="32" x="34" y="34"></rect>
+<rect fill="white" height="24" rx="3" width="24" x="38" y="38"></rect>
+<text fill="#006948" font-family="Plus Jakarta Sans" font-size="11" font-weight="bold" text-anchor="middle" x="50" y="54">PF</text>
+<rect fill="#131b2e" height="8" rx="1" width="8" x="36" y="70"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="6" x="48" y="70"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="10" x="58" y="72"></rect>
+<rect fill="#006948" height="6" rx="1" width="18" x="40" y="82"></rect>
+<rect fill="#131b2e" height="8" rx="1" width="12" x="62" y="82"></rect>
+<rect fill="#131b2e" height="6" rx="1" width="14" x="78" y="70"></rect>
+<rect fill="#131b2e" height="10" rx="1" width="10" x="82" y="80"></rect>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface font-mono mt-2 tracking-wider">
+          val.payfacil.cl/r/892410
+        </span>
+</div>
+<div class="mt-space-md flex flex-col gap-space-xs w-full">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm px-1">
+<span>Expira en:</span>
+<span class="font-label-md text-label-md font-semibold text-primary" id="countdownTimer">04:59 min</span>
+</div>
+<button class="w-full mt-space-sm h-11 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors" onclick="toggleQRModal(false)" type="button">
+          Finalizar Atención
+        </button>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE SCRIPTS FOR HU-04 FLOW -->
+<script>
+    function showToast(message, isSuccess = true) {
+      const toast = document.getElementById('toastNotification');
+      const toastMsg = document.getElementById('toastMessage');
+      const toastIcon = document.getElementById('toastIcon');
+      
+      toastMsg.innerText = message;
+      toastIcon.innerText = isSuccess ? 'check_circle' : 'error';
+      toastIcon.className = isSuccess ? 'material-symbols-outlined text-primary-fixed text-[20px]' : 'material-symbols-outlined text-error text-[20px]';
+
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    }
+
+    function handleSendWhatsApp(e) {
+      e.preventDefault();
+      const phone = document.getElementById('inputPhone').value;
+      if (!phone) return;
+      showToast(`Comprobante enviado por WhatsApp al +56 9 ${phone}`);
+    }
+
+    function handleSendEmail(e) {
+      e.preventDefault();
+      const email = document.getElementById('inputEmail').value;
+      if (!email) return;
+      showToast(`Boleta electrónica despachada a ${email}`);
+    }
+
+    function handleDownloadPDF() {
+      showToast('Generando y descargando PDF DTE #003492...');
+    }
+
+    function toggleQRModal(show) {
+      const modal = document.getElementById('qrModal');
+      const card = document.getElementById('qrModalCard');
+      if (show) {
+        modal.classList.remove('opacity-0', 'pointer-events-none');
+        modal.classList.add('opacity-100', 'pointer-events-auto');
+        card.classList.remove('scale-95');
+        card.classList.add('scale-100');
+      } else {
+        modal.classList.add('opacity-0', 'pointer-events-none');
+        modal.classList.remove('opacity-100', 'pointer-events-auto');
+        card.classList.add('scale-95');
+        card.classList.remove('scale-100');
+      }
+    }
+
+    function toggleCustomizeModal() {
+      showToast('Ajustes de personalización: Logotipo y leyenda guardados.');
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest mt-space-xl shadow-[0_-1px_8px_rgba(0,0,0,0.03)]"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant"><div class="flex flex-wrap items-center justify-center md:justify-start gap-space-lg"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">verified_user</span><span class="font-label-sm text-label-sm font-semibold">PCI DSS Certified Level 1</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">account_balance</span><span class="font-label-sm text-label-sm font-semibold">Depósito Bancario 24h</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2024 PayFácil Inc.</span></div></div></footer>
+
+</body></html>
