@@ -1,11 +1,16 @@
 import { MerchantProfile, ReceiptRecord } from '../types';
+import merchantAvatarImg from '../assets/images/merchant_profile_avatar_1795979982034.jpg';
+import bistroLogoImg from '../assets/images/bistro_santiago_logo_1795979982494.jpg';
+import softposCafeImg from '../assets/images/softpos_cafe_payment_1795979983210.jpg';
+import bakeryOwnerImg from '../assets/images/bakery_owner_portrait_1795979983561.jpg';
+import kycSelfieImg from '../assets/images/kyc_selfie_merchant_1795979984208.jpg';
 
 export const ASSET_PATHS = {
-  merchantAvatar: '/src/assets/images/merchant_profile_avatar_1795979982034.jpg',
-  bistroLogo: '/src/assets/images/bistro_santiago_logo_1795979982494.jpg',
-  softposCafe: '/src/assets/images/softpos_cafe_payment_1795979983210.jpg',
-  bakeryOwner: '/src/assets/images/bakery_owner_portrait_1795979983561.jpg',
-  kycSelfie: '/src/assets/images/kyc_selfie_merchant_1795979984208.jpg',
+  merchantAvatar: merchantAvatarImg,
+  bistroLogo: bistroLogoImg,
+  softposCafe: softposCafeImg,
+  bakeryOwner: bakeryOwnerImg,
+  kycSelfie: kycSelfieImg,
 };
 
 export const DEFAULT_MERCHANT: MerchantProfile = {

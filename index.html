@@ -29,5 +29,19 @@
   <body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && root.childElementCount === 0) {
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,sans-serif;background:#faf8ff;color:#131b2e;">' +
+            '<div style="max-width:480px;background:#fff;padding:24px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">' +
+            '<h1 style="margin:0 0 8px;font-size:20px;color:#006948;">PayFácil SoftPOS requiere Vite para iniciarse</h1>' +
+            '<p style="margin:0 0 12px;font-size:14px;line-height:1.5;color:#3d4a42;">Si abriste <code>index.html</code> directamente o con Live Server, el navegador no puede ejecutar archivos <code>.tsx</code> sin compilar.</p>' +
+            '<p style="margin:0;font-size:13px;line-height:1.5;color:#3d4a42;">Abre una terminal nueva en la carpeta del proyecto, ejecuta <strong>npm install</strong> y luego <strong>npm run dev</strong>, y entra a <strong>http://localhost:3000</strong>.</p>' +
+            '</div></div>';
+        }
+      }, 1800);
+    </script>
   </body>
 </html>
