@@ -1,4 +1,18 @@
-export type AppScreen = 'login' | 'registro' | 'kyc' | 'cobro' | 'comprobantes';
+export type AppScreen =
+  | 'login'
+  | 'registro'
+  | 'kyc'
+  | 'dashboard'
+  | 'cobro'
+  | 'cobro-qr'
+  | 'enlace-pago'
+  | 'historial'
+  | 'comprobantes'
+  | 'perfil';
+
+export type PaymentMethodType = 'NFC' | 'QR' | 'Enlace';
+
+export type TransactionStatus = 'Aprobada' | 'Pendiente' | 'Expirada';
 
 export interface MerchantProfile {
   titularName: string;
@@ -33,12 +47,16 @@ export interface ReceiptRecord {
   dteNumber: string;
   dateLabel: string;
   timeLabel: string;
+  isoDate: string;
+  timestamp: number;
   amount: number;
   fee: number;
   netAmount: number;
   authCode: string;
   txnId: string;
   paymentMethod: string;
+  methodType: PaymentMethodType;
+  txStatus: TransactionStatus;
   cardLabel: string;
   terminalLabel: string;
   destination: string;
@@ -47,4 +65,20 @@ export interface ReceiptRecord {
   statusLabel: string;
   securityHash: string;
   items: ReceiptItem[];
+}
+
+export interface PaymentLinkRecord {
+  id: string;
+  code: string;
+  url: string;
+  amount: number;
+  fee: number;
+  netAmount: number;
+  concept: string;
+  customerHint: string;
+  createdAtLabel: string;
+  isoDate: string;
+  timestamp: number;
+  status: 'Pendiente' | 'Pagado';
+  paidReceiptId?: string;
 }

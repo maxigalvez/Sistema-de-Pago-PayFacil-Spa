@@ -1,14 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { AppScreen, MerchantProfile, ReceiptRecord } from '../types';
 import { ASSET_PATHS, formatChileanPhone, formatCLP } from '../data/initialData';
-import { OperationalFooter, OperationalHeader } from '../components/AppShell';
+import { OperationalFooter, OperationalHeader, BottomNavBar } from '../components/AppShell';
 
 interface ReceiptsScreenProps {
   merchant: MerchantProfile;
   receipts: ReceiptRecord[];
   activeReceiptId: string;
-  counterMode: boolean;
-  onToggleCounterMode: () => void;
   onSelectReceipt: (id: string) => void;
   onUpdateReceiptDispatch: (
     id: string,
@@ -24,8 +22,6 @@ export const ReceiptsScreen: React.FC<ReceiptsScreenProps> = ({
   merchant,
   receipts,
   activeReceiptId,
-  counterMode,
-  onToggleCounterMode,
   onSelectReceipt,
   onUpdateReceiptDispatch,
   onUpdateMerchant,
@@ -274,13 +270,11 @@ export const ReceiptsScreen: React.FC<ReceiptsScreenProps> = ({
       <OperationalHeader
         currentScreen="comprobantes"
         merchant={merchant}
-        counterMode={counterMode}
-        onToggleCounterMode={onToggleCounterMode}
         onNavigate={onNavigate}
         onUpdateMerchant={onUpdateMerchant}
       />
 
-      <main className="w-full pt-36 flex-1 max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
+      <main className="w-full pt-24 md:pt-36 flex-1 max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
         <div className="flex flex-col w-full pb-10">
           {/* Operational Flow Header */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
@@ -597,6 +591,7 @@ export const ReceiptsScreen: React.FC<ReceiptsScreenProps> = ({
       </main>
 
       <OperationalFooter />
+      <BottomNavBar currentScreen="comprobantes" onNavigate={onNavigate} />
 
       {/* QR CODE MODAL OVERLAY */}
       {showQrModal && (

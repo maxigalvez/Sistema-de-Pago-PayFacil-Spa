@@ -1,11 +1,15 @@
-import React, { Component, useState } from 'react';
-import { AppScreen, MerchantProfile, ReceiptRecord } from './types';
-import { DEFAULT_MERCHANT, INITIAL_RECEIPTS } from './data/initialData';
+import React, { Component } from 'react';
+import { AppProvider, useApp } from './context/AppContext';
 import { LoginScreen } from './screens/LoginScreen';
 import { RegisterScreen } from './screens/RegisterScreen';
 import { KycScreen } from './screens/KycScreen';
+import { DashboardScreen } from './screens/DashboardScreen';
 import { CobroNfcScreen } from './screens/CobroNfcScreen';
+import { CobroQrScreen } from './screens/CobroQrScreen';
+import { PaymentLinkScreen } from './screens/PaymentLinkScreen';
+import { HistoryStatsScreen } from './screens/HistoryStatsScreen';
 import { ReceiptsScreen } from './screens/ReceiptsScreen';
+import { ProfileScreen } from './screens/ProfileScreen';
 
 interface ErrorBoundaryState {
   hasError: boolean;
@@ -43,109 +47,94 @@ class AppErrorBoundary extends Component<{ children: React.ReactNode }, ErrorBou
   }
 }
 
-export default function App() {
-  const [screen, setScreen] = useState<AppScreen>('login');
-  const [merchant, setMerchant] = useState<MerchantProfile>(DEFAULT_MERCHANT);
-  const [receipts, setReceipts] = useState<ReceiptRecord[]>(INITIAL_RECEIPTS);
-  const [activeReceiptId, setActiveReceiptId] = useState<string>(INITIAL_RECEIPTS[0].id);
-  const [counterMode, setCounterMode] = useState<boolean>(false);
-  const [lastIdentifier, setLastIdentifier] = useState<string>('77.491.204-K');
-
-  const handleNavigate = (next: AppScreen) => {
-    setScreen(next);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleUpdateMerchant = (updates: Partial<MerchantProfile>) => {
-    setMerchant((prev) => ({ ...prev, ...updates }));
-  };
-
-  const handleLogin = (identifier: string) => {
-    setLastIdentifier(identifier);
-  };
-
-  const handleTransactionApproved = (newReceipt: ReceiptRecord, goToReceipts: boolean) => {
-    setReceipts((prev) => [newReceipt, ...prev]);
-    setActiveReceiptId(newReceipt.id);
-    setMerchant((prev) => ({
-      ...prev,
-      availableBalance: prev.availableBalance + newReceipt.netAmount,
-    }));
-    if (goToReceipts) {
-      handleNavigate('comprobantes');
-    }
-  };
-
-  const handleUpdateReceiptDispatch = (
-    id: string,
-    channel: 'whatsapp' | 'email' | 'qr' | 'pdf',
-    destination: string,
-    statusLabel: string
-  ) => {
-    setReceipts((prev) =>
-      prev.map((item) =>
-        item.id === id
-          ? {
-              ...item,
-              channel,
-              destination,
-              statusLabel,
-            }
-          : item
-      )
-    );
-  };
+const AppRoutes: React.FC = () => {
+  const {
+    screen,
+    merchant,
+    receipts,
+    activeReceiptId,
+    lastIdentifier,
+    globalToast,
+    navigate,
+    updateMerchant,
+    login,
+    selectReceipt,
+    recordApprovedTransaction,
+    updateReceiptDispatch,
+    clearGlobalToast,
+  } = useApp();
 
   return (
-    <AppErrorBoundary>
+    <>
       {screen === 'login' && (
-        <LoginScreen
-          defaultIdentifier={lastIdentifier}
-          onNavigate={handleNavigate}
-          onLogin={handleLogin}
-        />
+        <LoginScreen defaultIdentifier={lastIdentifier} onNavigate={navigate} onLogin={login} />
       )}
 
       {screen === 'registro' && (
-        <RegisterScreen
-          merchant={merchant}
-          onRegisterComplete={handleUpdateMerchant}
-          onNavigate={handleNavigate}
-        />
+        <RegisterScreen merchant={merchant} onRegisterComplete={updateMerchant} onNavigate={navigate} />
       )}
 
       {screen === 'kyc' && (
-        <KycScreen
-          merchant={merchant}
-          onUpdateMerchant={handleUpdateMerchant}
-          onNavigate={handleNavigate}
-        />
+        <KycScreen merchant={merchant} onUpdateMerchant={updateMerchant} onNavigate={navigate} />
       )}
+
+      {screen === 'dashboard' && <DashboardScreen />}
 
       {screen === 'cobro' && (
         <CobroNfcScreen
           merchant={merchant}
-          counterMode={counterMode}
-          onToggleCounterMode={() => setCounterMode((prev) => !prev)}
-          onNavigate={handleNavigate}
-          onUpdateMerchant={handleUpdateMerchant}
-          onTransactionApproved={handleTransactionApproved}
+          onNavigate={navigate}
+          onUpdateMerchant={updateMerchant}
+          onTransactionApproved={recordApprovedTransaction}
         />
       )}
+
+      {screen === 'cobro-qr' && <CobroQrScreen />}
+
+      {screen === 'enlace-pago' && <PaymentLinkScreen />}
+
+      {screen === 'historial' && <HistoryStatsScreen />}
 
       {screen === 'comprobantes' && (
         <ReceiptsScreen
           merchant={merchant}
           receipts={receipts}
           activeReceiptId={activeReceiptId}
-          counterMode={counterMode}
-          onToggleCounterMode={() => setCounterMode((prev) => !prev)}
-          onSelectReceipt={setActiveReceiptId}
-          onUpdateReceiptDispatch={handleUpdateReceiptDispatch}
-          onUpdateMerchant={handleUpdateMerchant}
-          onNavigate={handleNavigate}
+          onSelectReceipt={selectReceipt}
+          onUpdateReceiptDispatch={updateReceiptDispatch}
+          onUpdateMerchant={updateMerchant}
+          onNavigate={navigate}
         />
       )}
+
+      {screen === 'perfil' && <ProfileScreen />}
+
+      {globalToast && (
+        <div
+          role="status"
+          onClick={clearGlobalToast}
+          className="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-50 flex items-center gap-2.5 px-4 py-3 bg-inverse-surface text-inverse-on-surface rounded-xl shadow-xl cursor-pointer max-w-sm"
+        >
+          <span
+            className={`material-symbols-outlined text-[20px] shrink-0 ${
+              globalToast.isSuccess ? 'text-primary-fixed' : 'text-error'
+            }`}
+          >
+            {globalToast.isSuccess ? 'check_circle' : 'error'}
+          </span>
+          <span className="text-[13px] font-semibold">{globalToast.message}</span>
+        </div>
+      )}
+    </>
+  );
+};
+
+export default function App() {
+  return (
+    <AppErrorBoundary>
+      <AppProvider>
+        <AppRoutes />
+      </AppProvider>
     </AppErrorBoundary>
   );
 }

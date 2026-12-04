@@ -83,8 +83,6 @@ export const KycScreen: React.FC<KycScreenProps> = ({ merchant, onUpdateMerchant
       <OperationalHeader
         currentScreen="kyc"
         merchant={merchant}
-        counterMode={false}
-        onToggleCounterMode={() => {}}
         onNavigate={onNavigate}
       />
 

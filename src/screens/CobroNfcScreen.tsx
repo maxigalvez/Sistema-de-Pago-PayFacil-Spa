@@ -1,12 +1,10 @@
 import React, { useRef, useState } from 'react';
 import { AppScreen, MerchantProfile, ReceiptRecord } from '../types';
-import { calculateMerchantFee, formatCLP } from '../data/initialData';
-import { OperationalFooter, OperationalHeader } from '../components/AppShell';
+import { calculateMerchantFee, formatCLP, getRelativeIsoDate } from '../data/initialData';
+import { BottomNavBar, OperationalFooter, OperationalHeader } from '../components/AppShell';
 
 interface CobroNfcScreenProps {
   merchant: MerchantProfile;
-  counterMode: boolean;
-  onToggleCounterMode: () => void;
   onNavigate: (screen: AppScreen) => void;
   onUpdateMerchant: (updates: Partial<MerchantProfile>) => void;
   onTransactionApproved: (receipt: ReceiptRecord, goToReceipts: boolean) => void;
@@ -16,8 +14,6 @@ type NfcStatus = 'idle' | 'ready' | 'reading';
 
 export const CobroNfcScreen: React.FC<CobroNfcScreenProps> = ({
   merchant,
-  counterMode,
-  onToggleCounterMode,
   onNavigate,
   onUpdateMerchant,
   onTransactionApproved,
@@ -57,12 +53,16 @@ export const CobroNfcScreen: React.FC<CobroNfcScreenProps> = ({
       dteNumber: `DTE #00${folioNum}`,
       dateLabel: `Hoy - ${hh}:${mm} hrs`,
       timeLabel: `${hh}:${mm} hrs`,
+      isoDate: getRelativeIsoDate(0),
+      timestamp: Date.now(),
       amount: numericAmount,
       fee,
       netAmount: net,
       authCode: `AUT-${authNum}`,
       txnId: `TXN-2026-${authNum}`,
       paymentMethod: 'NFC Contactless',
+      methodType: 'NFC',
+      txStatus: 'Aprobada',
       cardLabel: pickedCard,
       terminalLabel: `Terminal ${merchant.terminalId} (SoftPOS)`,
       destination: 'Por definir al emitir',
@@ -129,13 +129,11 @@ export const CobroNfcScreen: React.FC<CobroNfcScreenProps> = ({
       <OperationalHeader
         currentScreen="cobro"
         merchant={merchant}
-        counterMode={counterMode}
-        onToggleCounterMode={onToggleCounterMode}
         onNavigate={onNavigate}
         onUpdateMerchant={onUpdateMerchant}
       />
 
-      <main className="w-full pt-36 flex-1 max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
+      <main className="w-full pt-24 md:pt-36 flex-1 max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
         <div className="flex flex-col w-full pb-10">
           {/* Top Operational Context Banner */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-6">
@@ -186,9 +184,7 @@ export const CobroNfcScreen: React.FC<CobroNfcScreenProps> = ({
                       const clean = e.target.value.replace(/\D/g, '').slice(0, 8);
                       setRawAmount(clean || '0');
                     }}
-                    className={`w-56 bg-transparent text-primary font-display text-center font-bold outline-none border-b-2 border-primary/30 focus:border-primary transition-colors tabular-nums ${
-                      counterMode ? 'text-[52px] leading-tight' : 'text-[42px] leading-tight'
-                    }`}
+                    className="w-56 bg-transparent text-primary font-display text-center font-bold outline-none border-b-2 border-primary/30 focus:border-primary transition-colors tabular-nums text-[42px] leading-tight"
                   />
                 </div>
 
@@ -346,6 +342,7 @@ export const CobroNfcScreen: React.FC<CobroNfcScreenProps> = ({
       </main>
 
       <OperationalFooter />
+      <BottomNavBar currentScreen="cobro" onNavigate={onNavigate} />
 
       {/* APPROVAL MODAL (#modal-success) */}
       {approvedTx && (

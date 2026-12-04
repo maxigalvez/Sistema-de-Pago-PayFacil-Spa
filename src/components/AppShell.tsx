@@ -127,7 +127,7 @@ export const AuthFooter: React.FC = () => {
                     Financiero (CMF) de Chile.
                   </p>
                   <p>
-                    La comisión estándar por transacción NFC presencial es de 1,49% + IVA (1,77% total) sin arriendo
+                    La comisión estándar por transacción NFC, QR o Enlace es de 1,49% + IVA (1,77% total) sin arriendo
                     mensual ni costos de mantención. Las liquidaciones se abonan en 24 horas hábiles.
                   </p>
                 </>
@@ -179,8 +179,6 @@ export const AuthFooter: React.FC = () => {
 interface OperationalHeaderProps {
   currentScreen: AppScreen;
   merchant: MerchantProfile;
-  counterMode: boolean;
-  onToggleCounterMode: () => void;
   onNavigate: (screen: AppScreen) => void;
   onUpdateMerchant?: (updates: Partial<MerchantProfile>) => void;
 }
@@ -188,8 +186,6 @@ interface OperationalHeaderProps {
 export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
   currentScreen,
   merchant,
-  counterMode,
-  onToggleCounterMode,
   onNavigate,
   onUpdateMerchant,
 }) => {
@@ -213,15 +209,22 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
     setModalMode(null);
   };
 
+  const navLinkClass = (active: boolean) =>
+    `h-full flex items-center justify-center md:justify-start px-1.5 md:px-0 text-[13px] transition-colors shrink-0 whitespace-nowrap ${
+      active
+        ? 'text-primary border-b-2 border-primary font-semibold'
+        : 'text-on-surface-variant hover:text-on-surface font-medium'
+    }`;
+
   return (
     <>
       <header className="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
-        <div className="h-20 w-full px-4 md:px-6 lg:px-8 max-w-[1200px] mx-auto flex items-center justify-between gap-4">
+        <div className="h-16 md:h-20 w-full px-4 md:px-6 lg:px-8 max-w-[1200px] mx-auto flex items-center justify-between gap-4">
           {/* Left Zone: Brand */}
           <div className="flex items-center gap-6">
             <button
               type="button"
-              onClick={() => onNavigate(isKyc ? 'kyc' : 'cobro')}
+              onClick={() => onNavigate(isKyc ? 'kyc' : 'dashboard')}
               className="flex items-center gap-2.5 text-left cursor-pointer shrink-0"
             >
               <PayFacilLogo className="w-8 h-8" />
@@ -250,25 +253,8 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
             </div>
           ) : (
             <div className="flex items-center gap-3 shrink-0">
-              <button
-                type="button"
-                onClick={onToggleCounterMode}
-                title="Alternar Modo Mostrador"
-                className={`hidden lg:flex items-center gap-1.5 px-3 py-2 rounded-lg text-[12px] font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                  counterMode
-                    ? 'bg-primary text-on-primary shadow-sm'
-                    : 'bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'
-                }`}
-              >
-                <span className="material-symbols-outlined text-[18px]">sync_alt</span>
-                <span>{counterMode ? 'Modo Mostrador Activo' : 'Modo Mostrador'}</span>
-              </button>
-
               {/* Profile Dropdown */}
-              <div
-                className="relative group pl-1"
-                onMouseLeave={() => setMenuOpen(false)}
-              >
+              <div className="relative group pl-1" onMouseLeave={() => setMenuOpen(false)}>
                 <button
                   type="button"
                   id="btn-user-profile-menu"
@@ -325,6 +311,18 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
 
                   <div className="py-1 border-b border-surface-container-low">
                     <a
+                      href="#perfil"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setMenuOpen(false);
+                        onNavigate('perfil');
+                      }}
+                      className="flex items-center gap-2.5 px-4 py-2 text-[13px] font-medium text-on-surface hover:bg-surface-container-low transition-colors"
+                    >
+                      <span className="material-symbols-outlined text-[18px] text-primary">account_circle</span>
+                      <span>Perfil del Comercio</span>
+                    </a>
+                    <a
                       href="#mi-comercio"
                       onClick={(e) => {
                         e.preventDefault();
@@ -353,7 +351,7 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
                       <span className="material-symbols-outlined text-[18px] text-on-surface-variant">
                         manage_accounts
                       </span>
-                      <span>Ajustes de Perfil</span>
+                      <span>Ajustes Rápidos</span>
                     </a>
                   </div>
 
@@ -377,13 +375,23 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
           )}
         </div>
 
-        {/* Sub-navigation bar for POS & Receipts */}
+        {/* Desktop Sub-navigation bar */}
         {!isKyc && (
-          <div className="w-full px-4 md:px-6 lg:px-8 max-w-[1200px] mx-auto border-t border-surface-container-low/80">
+          <div className="hidden md:block w-full px-4 md:px-6 lg:px-8 max-w-[1200px] mx-auto border-t border-surface-container-low/80">
             <nav
-              className="grid grid-cols-2 gap-2 md:flex md:items-center md:gap-8 h-11"
+              className="flex items-center gap-6 lg:gap-8 h-11 overflow-x-auto"
               data-active-classes="text-primary border-b-2 border-primary font-semibold"
             >
+              <a
+                href="#inicio"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('dashboard');
+                }}
+                className={navLinkClass(currentScreen === 'dashboard')}
+              >
+                Inicio
+              </a>
               <a
                 href="#cobro"
                 data-path="cobro-nfc-inmediato"
@@ -392,13 +400,42 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
                   e.preventDefault();
                   onNavigate('cobro');
                 }}
-                className={`h-full flex items-center justify-center md:justify-start px-1.5 md:px-0 text-[12px] sm:text-[13px] md:text-[14px] transition-colors min-w-0 ${
-                  currentScreen === 'cobro'
-                    ? 'text-primary border-b-2 border-primary font-semibold'
-                    : 'text-on-surface-variant hover:text-on-surface font-medium'
-                }`}
+                className={navLinkClass(currentScreen === 'cobro')}
               >
-                <span className="truncate whitespace-nowrap">Cobro NFC Inmediato</span>
+                Cobro NFC Inmediato
+              </a>
+              <a
+                href="#cobro-qr"
+                aria-current={currentScreen === 'cobro-qr' ? 'page' : undefined}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('cobro-qr');
+                }}
+                className={navLinkClass(currentScreen === 'cobro-qr')}
+              >
+                Cobro QR
+              </a>
+              <a
+                href="#enlace-pago"
+                aria-current={currentScreen === 'enlace-pago' ? 'page' : undefined}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('enlace-pago');
+                }}
+                className={navLinkClass(currentScreen === 'enlace-pago')}
+              >
+                Enlace de Pago
+              </a>
+              <a
+                href="#historial"
+                aria-current={currentScreen === 'historial' ? 'page' : undefined}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('historial');
+                }}
+                className={navLinkClass(currentScreen === 'historial')}
+              >
+                Historial y Estadísticas
               </a>
               <a
                 href="#comprobantes"
@@ -408,13 +445,9 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
                   e.preventDefault();
                   onNavigate('comprobantes');
                 }}
-                className={`h-full flex items-center justify-center md:justify-start px-1.5 md:px-0 text-[12px] sm:text-[13px] md:text-[14px] transition-colors min-w-0 ${
-                  currentScreen === 'comprobantes'
-                    ? 'text-primary border-b-2 border-primary font-semibold'
-                    : 'text-on-surface-variant hover:text-on-surface font-medium'
-                }`}
+                className={navLinkClass(currentScreen === 'comprobantes')}
               >
-                <span className="truncate whitespace-nowrap">Historial &amp; Comprobantes</span>
+                Comprobantes
               </a>
             </nav>
           </div>
@@ -560,9 +593,202 @@ export const OperationalHeader: React.FC<OperationalHeaderProps> = ({
   );
 };
 
+interface BottomNavBarProps {
+  currentScreen: AppScreen;
+  onNavigate: (screen: AppScreen) => void;
+}
+
+export const BottomNavBar: React.FC<BottomNavBarProps> = ({ currentScreen, onNavigate }) => {
+  const [chargeDrawerOpen, setChargeDrawerOpen] = useState(false);
+
+  const isChargeActive =
+    currentScreen === 'cobro' || currentScreen === 'cobro-qr' || currentScreen === 'enlace-pago';
+  const isHistoryActive = currentScreen === 'historial' || currentScreen === 'comprobantes';
+
+  const handleChargeSelect = (target: 'cobro' | 'cobro-qr' | 'enlace-pago') => {
+    setChargeDrawerOpen(false);
+    onNavigate(target);
+  };
+
+  return (
+    <div className="md:hidden no-print">
+      {chargeDrawerOpen && (
+        <div
+          className="fixed inset-0 z-40 bg-inverse-surface/35 backdrop-blur-[2px]"
+          onClick={() => setChargeDrawerOpen(false)}
+        >
+          <div
+            className="fixed bottom-16 left-3 right-3 bg-surface-container-lowest rounded-2xl shadow-2xl border border-surface-container-high p-3 space-y-1.5"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="px-2 py-1 flex items-center justify-between">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-on-surface-variant">
+                Elige método de cobro
+              </span>
+              <button
+                type="button"
+                onClick={() => setChargeDrawerOpen(false)}
+                className="text-on-surface-variant p-1"
+                aria-label="Cerrar selector"
+              >
+                <span className="material-symbols-outlined text-[18px]">close</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => handleChargeSelect('cobro')}
+              className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-left transition-colors cursor-pointer ${
+                currentScreen === 'cobro'
+                  ? 'bg-primary text-on-primary'
+                  : 'bg-surface-container-low text-on-surface hover:bg-surface-container'
+              }`}
+            >
+              <div className="flex items-center gap-3">
+                <span className="material-symbols-outlined text-[22px]">contactless</span>
+                <div>
+                  <p className="text-[13px] font-semibold">Cobro NFC Inmediato</p>
+                  <p className={`text-[11px] ${currentScreen === 'cobro' ? 'text-on-primary/80' : 'text-on-surface-variant'}`}>
+                    Tarjeta física o billetera en tu celular
+                  </p>
+                </div>
+              </div>
+              <span className="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleChargeSelect('cobro-qr')}
+              className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-left transition-colors cursor-pointer ${
+                currentScreen === 'cobro-qr'
+                  ? 'bg-primary text-on-primary'
+                  : 'bg-surface-container-low text-on-surface hover:bg-surface-container'
+              }`}
+            >
+              <div className="flex items-center gap-3">
+                <span className="material-symbols-outlined text-[22px]">qr_code_2</span>
+                <div>
+                  <p className="text-[13px] font-semibold">Cobro por Código QR</p>
+                  <p className={`text-[11px] ${currentScreen === 'cobro-qr' ? 'text-on-primary/80' : 'text-on-surface-variant'}`}>
+                    Código dinámico para escanear en mostrador
+                  </p>
+                </div>
+              </div>
+              <span className="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleChargeSelect('enlace-pago')}
+              className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-left transition-colors cursor-pointer ${
+                currentScreen === 'enlace-pago'
+                  ? 'bg-primary text-on-primary'
+                  : 'bg-surface-container-low text-on-surface hover:bg-surface-container'
+              }`}
+            >
+              <div className="flex items-center gap-3">
+                <span className="material-symbols-outlined text-[22px]">link</span>
+                <div>
+                  <p className="text-[13px] font-semibold">Enlace de Pago</p>
+                  <p className={`text-[11px] ${currentScreen === 'enlace-pago' ? 'text-on-primary/80' : 'text-on-surface-variant'}`}>
+                    Venta a distancia por WhatsApp o correo
+                  </p>
+                </div>
+              </div>
+              <span className="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      )}
+
+      <nav
+        aria-label="Navegación principal móvil"
+        className="fixed bottom-0 inset-x-0 z-40 h-16 bg-surface-container-lowest/95 backdrop-blur-xl border-t border-surface-container-high shadow-[0_-4px_16px_rgba(0,0,0,0.06)] grid grid-cols-4"
+      >
+        <button
+          type="button"
+          onClick={() => {
+            setChargeDrawerOpen(false);
+            onNavigate('dashboard');
+          }}
+          className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-semibold transition-colors cursor-pointer ${
+            currentScreen === 'dashboard' ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface'
+          }`}
+        >
+          <span
+            className={`material-symbols-outlined text-[22px] ${
+              currentScreen === 'dashboard' ? 'material-symbols-filled' : ''
+            }`}
+          >
+            home
+          </span>
+          <span className="whitespace-nowrap">Inicio</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setChargeDrawerOpen((prev) => !prev)}
+          className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-semibold transition-colors cursor-pointer ${
+            isChargeActive || chargeDrawerOpen ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface'
+          }`}
+        >
+          <span
+            className={`material-symbols-outlined text-[22px] ${
+              isChargeActive || chargeDrawerOpen ? 'material-symbols-filled' : ''
+            }`}
+          >
+            point_of_sale
+          </span>
+          <span className="whitespace-nowrap">Cobrar</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            setChargeDrawerOpen(false);
+            onNavigate('historial');
+          }}
+          className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-semibold transition-colors cursor-pointer ${
+            isHistoryActive ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface'
+          }`}
+        >
+          <span
+            className={`material-symbols-outlined text-[22px] ${
+              isHistoryActive ? 'material-symbols-filled' : ''
+            }`}
+          >
+            bar_chart
+          </span>
+          <span className="whitespace-nowrap">Historial</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            setChargeDrawerOpen(false);
+            onNavigate('perfil');
+          }}
+          className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-semibold transition-colors cursor-pointer ${
+            currentScreen === 'perfil' ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface'
+          }`}
+        >
+          <span
+            className={`material-symbols-outlined text-[22px] ${
+              currentScreen === 'perfil' ? 'material-symbols-filled' : ''
+            }`}
+          >
+            person
+          </span>
+          <span className="whitespace-nowrap">Perfil</span>
+        </button>
+      </nav>
+    </div>
+  );
+};
+
 export const OperationalFooter: React.FC = () => {
   return (
-    <footer className="w-full bg-surface-container-lowest mt-10 shadow-[0_-1px_8px_rgba(0,0,0,0.03)] no-print">
+    <footer className="w-full bg-surface-container-lowest mt-10 pb-20 md:pb-0 shadow-[0_-1px_8px_rgba(0,0,0,0.03)] no-print">
       <div className="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-on-surface-variant">
         <div className="flex flex-wrap items-center justify-center md:justify-start gap-6">
           <div className="flex items-center gap-1.5">

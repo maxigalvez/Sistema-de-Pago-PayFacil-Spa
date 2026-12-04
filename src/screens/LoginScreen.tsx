@@ -27,7 +27,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
     e.preventDefault();
     if (!identifier.trim()) return;
     onLogin(identifier.trim());
-    onNavigate('cobro');
+    onNavigate('dashboard');
   };
 
   const handleRecoverySubmit = (e: React.FormEvent) => {
@@ -39,7 +39,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
   const handleAltAuthConfirm = () => {
     setAltAuthModal(null);
     onLogin(identifier || '77.491.204-K');
-    onNavigate('cobro');
+    onNavigate('dashboard');
   };
 
   return (
